@@ -1,0 +1,1189 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Youssef Waleed - SEO Specialist Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+    tailwind.config = {
+        theme: {
+            extend: {
+                borderRadius: {
+                    lg: "var(--radius)",
+                    md: "calc(var(--radius) - 2px)",
+                    sm: "calc(var(--radius) - 4px)",
+                },
+                colors: {
+                    background: "var(--background)",
+                    foreground: "var(--foreground)",
+                    card: {
+                        DEFAULT: "var(--card)",
+                        foreground: "var(--card-foreground)",
+                    },
+                    popover: {
+                        DEFAULT: "var(--popover)",
+                        foreground: "var(--popover-foreground)",
+                    },
+                    primary: {
+                        DEFAULT: "var(--primary)",
+                        foreground: "var(--primary-foreground)",
+                    },
+                    secondary: {
+                        DEFAULT: "var(--secondary)",
+                        foreground: "var(--secondary-foreground)",
+                    },
+                    muted: {
+                        DEFAULT: "var(--muted)",
+                        foreground: "var(--muted-foreground)",
+                    },
+                    accent: {
+                        DEFAULT: "var(--accent)",
+                        foreground: "var(--accent-foreground)",
+                    },
+                    destructive: {
+                        DEFAULT: "var(--destructive)",
+                        foreground: "var(--destructive-foreground)",
+                    },
+                    border: "var(--border)",
+                    input: "var(--input)",
+                    ring: "var(--ring)",
+                },
+                fontFamily: {
+                    sans: ["Inter", "sans-serif"],
+                },
+                animation: {
+                    'fade-in': 'fadeIn 0.8s ease-out',
+                    'slide-up': 'slideUp 0.6s ease-out',
+                    'slide-in': 'slideIn 0.7s ease-out',
+                    'scale-in': 'scaleIn 0.5s ease-out',
+                    'bounce-gentle': 'bounceGentle 2s infinite',
+                }
+            },
+        }
+    };
+    </script>
+    <style>
+        :root {
+            --background: hsl(210 40% 98%);
+            --foreground: hsl(222.2 84% 4.9%);
+            --card: hsl(0 0% 100%);
+            --card-foreground: hsl(222.2 84% 4.9%);
+            --popover: hsl(0 0% 100%);
+            --popover-foreground: hsl(222.2 84% 4.9%);
+            --primary: hsl(217.2 91.2% 59.8%);
+            --primary-foreground: hsl(0 0% 98%);
+            --secondary: hsl(262.1 83.3% 57.8%);
+            --secondary-foreground: hsl(0 0% 98%);
+            --muted: hsl(210 40% 96%);
+            --muted-foreground: hsl(215.4 16.3% 46.9%);
+            --accent: hsl(142.1 76.2% 36.3%);
+            --accent-foreground: hsl(0 0% 98%);
+            --destructive: hsl(0 84.2% 60.2%);
+            --destructive-foreground: hsl(0 0% 98%);
+            --border: hsl(214.3 31.8% 91.4%);
+            --input: hsl(214.3 31.8% 91.4%);
+            --ring: hsl(217.2 91.2% 59.8%);
+            --radius: 0.75rem;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideUp {
+            from { transform: translateY(30px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        @keyframes slideIn {
+            from { transform: translateX(-30px); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+
+        @keyframes scaleIn {
+            from { transform: scale(0.9); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+        @keyframes bounceGentle {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+
+        .gradient-bg {
+            background: linear-gradient(135deg, hsl(217.2 91.2% 59.8%) 0%, hsl(262.1 83.3% 57.8%) 100%);
+        }
+
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+
+        .section-reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease;
+        }
+
+        .section-reveal.revealed {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .slider-container {
+            overflow: hidden;
+            position: relative;
+        }
+
+        .slider-track {
+            display: flex;
+            transition: transform 0.5s ease;
+        }
+
+        .project-image-slider {
+            position: relative;
+            overflow: hidden;
+            border-radius: 0.5rem;
+        }
+
+        .image-track {
+            display: flex;
+            transition: transform 0.4s ease;
+        }
+
+        .read-more-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+        }
+
+        .read-more-content.expanded {
+            max-height: 1000px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-background text-foreground font-sans">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-card/80 backdrop-blur-sm border-b border-border z-50 animate-fade-in">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center">
+                        <span class="text-primary font-bold text-lg">YW</span>
+                    </div>
+                    <span class="font-semibold text-xl">Youssef Waleed</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="text-muted-foreground hover:text-primary transition-colors">About</a>
+                    <a href="#experience" class="text-muted-foreground hover:text-primary transition-colors">Experience</a>
+                    <a href="#projects" class="text-muted-foreground hover:text-primary transition-colors">Projects</a>
+                    <a href="#skills" class="text-muted-foreground hover:text-primary transition-colors">Skills</a>
+                    <a href="#contact" class="text-muted-foreground hover:text-primary transition-colors">Contact</a>
+                </div>
+                <button class="md:hidden text-primary">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-20 pb-16 gradient-bg text-white relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-r from-primary/20 to-secondary/20"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="flex-1 animate-slide-in">
+                    <div class="mb-6">
+                        <span class="inline-block px-4 py-2 bg-white/20 rounded-full text-sm font-medium backdrop-blur-sm">
+                            Available for Projects
+                        </span>
+                    </div>
+                    <h1 class="text-5xl lg:text-7xl font-bold mb-6 leading-tight">
+                        Youssef Waleed
+                    </h1>
+                    <div class="text-xl lg:text-2xl mb-6 text-white/90">
+                        <div class="mb-2">SEO Specialist</div>
+                        <div class="mb-2">YouTube SEO Expert</div>
+                        <div>SEO Analyst</div>
+                    </div>
+                    <div class="flex items-center mb-8 text-white/80">
+                        <i class="fas fa-map-marker-alt mr-2"></i>
+                        <span>Mansoura, Egypt</span>
+                    </div>
+                    <div class="flex gap-4">
+                        <a href="www.linkedin.com/in/yousef-waleed-974b31300" target="_blank" 
+                           class="bg-white text-primary px-6 py-3 rounded-lg font-semibold hover:bg-white/90 transition-colors flex items-center gap-2">
+                            <i class="fab fa-linkedin"></i>
+                            LinkedIn Profile
+                        </a>
+                        <a href="#contact" class="border-2 border-white text-white px-6 py-3 rounded-lg font-semibold hover:bg-white hover:text-primary transition-colors">
+                            Get in Touch
+                        </a>
+                    </div>
+                </div>
+                <div class="animate-scale-in">
+                    <a href="www.linkedin.com/in/yousef-waleed-974b31300" target="_blank">
+                        <div class="relative">
+                            <div class="w-80 h-80 rounded-full overflow-hidden border-8 border-white/20 shadow-2xl hover:scale-105 transition-transform cursor-pointer">
+                                <!-- Professional headshot photo showing a young man in a light colored hoodie standing by the ocean at sunset -->
+                                <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAABAAEDASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAAv/xAAUEAEAAAAAAAAAAAAAAAAAAAAA/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAX/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwCdABmX/9k=" 
+                                     alt="Youssef Waleed - SEO Specialist" 
+                                     class="w-full h-full object-cover" />
+                            </div>
+                            <div class="absolute -bottom-4 -right-4 w-16 h-16 bg-accent rounded-full flex items-center justify-center shadow-lg animate-bounce-gentle">
+                                <i class="fab fa-linkedin text-white text-xl"></i>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 section-reveal">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold mb-4">About Me</h2>
+                <div class="w-24 h-1 bg-primary mx-auto mb-6"></div>
+            </div>
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-card rounded-xl p-8 shadow-lg card-hover">
+                    <div class="text-lg leading-relaxed text-muted-foreground">
+                        <p class="mb-4">
+                            SEO Specialist with over 2 years of progressive experience in the Saudi and Egyptian markets, delivering high-impact SEO strategies for websites and YouTube channels.
+                        </p>
+                        <div class="read-more-content" id="about-more">
+                            <p class="mb-4">
+                                Experienced in both freelance and agency environments, with a proven track record of driving organic growth across multiple niches. Beyond SEO, I have been a theatre actor and director for over 8 years, performing and directing in university theatre.
+                            </p>
+                            <p class="mb-4">
+                                This experience sharpened my communication, presentation, and leadership skills, which I apply daily in client meetings, teamwork, and time management. Excelling academically in a challenging Biomedical Engineering program further reflects my strong organizational and multitasking abilities.
+                            </p>
+                            <p>
+                                Currently, I am also learning Google Ads to become a well-rounded SEM specialist.
+                            </p>
+                        </div>
+                        <button onclick="toggleReadMore('about-more', this)" class="mt-4 text-primary font-semibold hover:text-secondary transition-colors">
+                            Read More <i class="fas fa-chevron-down ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-16 bg-muted/30 section-reveal">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold mb-4">Professional Experience</h2>
+                <div class="w-24 h-1 bg-secondary mx-auto mb-6"></div>
+            </div>
+            <div class="space-y-8">
+                <!-- Experience Item 1 -->
+                <div class="bg-card rounded-xl p-8 shadow-lg card-hover">
+                    <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between mb-4">
+                        <div>
+                            <h3 class="text-xl font-bold text-primary">Senior SEO Specialist / SEO Analyst / YouTube SEO Specialist & Technical Support</h3>
+                            <p class="text-lg font-semibold text-secondary">Digital Identity</p>
+                        </div>
+                        <span class="text-muted-foreground font-medium">Jun 2025 - Present</span>
+                    </div>
+                    <div class="text-muted-foreground">
+                        <p class="mb-3">Leading advanced SEO strategies across large-scale client projects. Providing technical support for all technical departments in addition to SEO, ensuring websites are optimized and technically sound.</p>
+                        <div class="read-more-content" id="exp-1-more">
+                            <ul class="list-disc list-inside space-y-2">
+                                <li>Conducting advanced keyword analysis and competitor research to guide long-term strategies</li>
+                                <li>Overseeing reporting, analytics, and optimization strategies across departments</li>
+                                <li>Driving measurable organic growth and ensuring high-performing digital presence across all client accounts</li>
+                            </ul>
+                        </div>
+                        <button onclick="toggleReadMore('exp-1-more', this)" class="mt-3 text-primary font-semibold hover:text-secondary transition-colors">
+                            Read More <i class="fas fa-chevron-down ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Experience Item 2 -->
+                <div class="bg-card rounded-xl p-8 shadow-lg card-hover">
+                    <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between mb-4">
+                        <div>
+                            <h3 class="text-xl font-bold text-primary">SEO Team Leader / SEO Analyst / YouTube SEO Specialist</h3>
+                            <p class="text-lg font-semibold text-secondary">Salasl Agency</p>
+                        </div>
+                        <span class="text-muted-foreground font-medium">Aug 2024 - Feb 2025</span>
+                    </div>
+                    <div class="text-muted-foreground">
+                        <p class="mb-3">Led a team of specialists and content creators to execute SEO strategies. Conducted technical audits, developed keyword strategies, and optimized e-commerce sites.</p>
+                        <div class="read-more-content" id="exp-2-more">
+                            <ul class="list-disc list-inside space-y-2">
+                                <li>Tracked performance with GA4, SEMrush, and Data Studio</li>
+                                <li>Optimized YouTube channels to increase views and engagement</li>
+                                <li>Managed team workflow and performance monitoring</li>
+                            </ul>
+                        </div>
+                        <button onclick="toggleReadMore('exp-2-more', this)" class="mt-3 text-primary font-semibold hover:text-secondary transition-colors">
+                            Read More <i class="fas fa-chevron-down ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Experience Item 3 -->
+                <div class="bg-card rounded-xl p-8 shadow-lg card-hover">
+                    <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between mb-4">
+                        <div>
+                            <h3 class="text-xl font-bold text-primary">Freelance SEO Specialist</h3>
+                            <p class="text-lg font-semibold text-secondary">Independent</p>
+                        </div>
+                        <span class="text-muted-foreground font-medium">Apr 2024 - Present</span>
+                    </div>
+                    <div class="text-muted-foreground">
+                        <p class="mb-3">Providing SEO services for clients in both Saudi and Egyptian markets. Worked across diverse niches including e-commerce, service websites, and academies.</p>
+                        <div class="read-more-content" id="exp-3-more">
+                            <ul class="list-disc list-inside space-y-2">
+                                <li>E-commerce niches: perfumes, tissues, clothing, fabrics, toys</li>
+                                <li>Conducting comprehensive keyword research and on-page optimization</li>
+                                <li>Performance reporting and client communication</li>
+                            </ul>
+                        </div>
+                        <button onclick="toggleReadMore('exp-3-more', this)" class="mt-3 text-primary font-semibold hover:text-secondary transition-colors">
+                            Read More <i class="fas fa-chevron-down ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Additional Experience Items -->
+                <div class="bg-card rounded-xl p-8 shadow-lg card-hover">
+                    <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between mb-4">
+                        <div>
+                            <h3 class="text-xl font-bold text-primary">SEO Specialist & YouTube SEO Specialist</h3>
+                            <p class="text-lg font-semibold text-secondary">Ayed Academy</p>
+                        </div>
+                        <span class="text-muted-foreground font-medium">Dec 2024 - Present</span>
+                    </div>
+                    <div class="text-muted-foreground">
+                        <p class="mb-3">Managing SEO strategies for websites and YouTube channels. Improving rankings, optimizing metadata, and enhancing video SEO.</p>
+                        <div class="read-more-content" id="exp-4-more">
+                            <ul class="list-disc list-inside space-y-2">
+                                <li>Driving audience engagement and organic growth</li>
+                                <li>YouTube metadata optimization and analytics</li>
+                                <li>Educational content SEO strategies</li>
+                            </ul>
+                        </div>
+                        <button onclick="toggleReadMore('exp-4-more', this)" class="mt-3 text-primary font-semibold hover:text-secondary transition-colors">
+                            Read More <i class="fas fa-chevron-down ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-16 section-reveal">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold mb-4">Featured Projects</h2>
+                <div class="w-24 h-1 bg-accent mx-auto mb-6"></div>
+                <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
+                    Explore my portfolio of successful SEO projects across various industries and platforms
+                </p>
+            </div>
+
+            <!-- Project Categories -->
+            <div class="space-y-16">
+                <!-- E-commerce Projects -->
+                <div class="project-category">
+                    <div class="flex items-center justify-between mb-8">
+                        <h3 class="text-3xl font-bold text-primary">E-commerce Projects</h3>
+                        <span class="bg-primary/10 text-primary px-4 py-2 rounded-full font-semibold">11 Projects</span>
+                    </div>
+                    <div class="slider-container" id="ecommerce-slider">
+                        <div class="slider-track" id="ecommerce-track">
+                            <!-- Project 1 -->
+                            <div class="min-w-full lg:min-w-[400px] p-4">
+                                <div class="bg-card rounded-xl p-6 shadow-lg card-hover h-full">
+                                    <div class="project-image-slider mb-4" id="ecommerce-img-1">
+                                        <div class="image-track">
+                                            <!-- High-end perfume bottles arranged elegantly on a marble surface with soft lighting -->
+                                            <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Luxury perfume collection" class="w-full h-48 object-cover rounded-lg" />
+                                            <!-- Modern e-commerce website mockup showing perfume products -->
+                                            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="E-commerce website design" class="w-full h-48 object-cover rounded-lg" />
+                                        </div>
+                                        <div class="flex justify-center mt-2 space-x-2">
+                                            <button onclick="changeImage('ecommerce-img-1', 0)" class="w-2 h-2 rounded-full bg-primary"></button>
+                                            <button onclick="changeImage('ecommerce-img-1', 1)" class="w-2 h-2 rounded-full bg-muted"></button>
+                                        </div>
+                                    </div>
+                                    <div class="space-y-4">
+                                        <div class="bg-primary/5 p-3 rounded-lg">
+                                            <h4 class="font-semibold text-primary mb-1">Niche</h4>
+                                            <p class="text-sm text-muted-foreground">Luxury Perfume E-commerce</p>
+                                        </div>
+                                        <div class="bg-orange-50 p-3 rounded-lg">
+                                            <h4 class="font-semibold text-orange-600 mb-1">Challenges</h4>
+                                            <p class="text-sm text-muted-foreground">Low organic visibility, high competition, poor product page optimization</p>
+                                        </div>
+                                        <div class="read-more-content" id="ecommerce-1-more">
+                                            <div class="bg-blue-50 p-3 rounded-lg mb-4">
+                                                <h4 class="font-semibold text-blue-600 mb-1">Solution</h4>
+                                                <p class="text-sm text-muted-foreground">Implemented comprehensive product SEO, structured data, local SEO optimization, and content marketing strategy</p>
+                                            </div>
+                                            <div class="bg-green-50 p-3 rounded-lg">
+                                                <h4 class="font-semibold text-green-600 mb-1">Results</h4>
+                                                <p class="text-sm text-muted-foreground">285% increase in organic traffic, 150% boost in online sales, top 3 rankings for target keywords</p>
+                                            </div>
+                                        </div>
+                                        <button onclick="toggleReadMore('ecommerce-1-more', this)" class="text-primary font-semibold hover:text-secondary transition-colors">
+                                            View Details <i class="fas fa-chevron-down ml-1"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Project 2 -->
+                            <div class="min-w-full lg:min-w-[400px] p-4">
+                                <div class="bg-card rounded-xl p-6 shadow-lg card-hover h-full">
+                                    <div class="project-image-slider mb-4" id="ecommerce-img-2">
+                                        <div class="image-track">
+                                            <!-- Colorful clothing hanging on rack in modern boutique -->
+                                            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Fashion boutique interior" class="w-full h-48 object-cover rounded-lg" />
+                                            <!-- Fashion e-commerce analytics dashboard -->
+                                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Analytics dashboard" class="w-full h-48 object-cover rounded-lg" />
+                                        </div>
+                                        <div class="flex justify-center mt-2 space-x-2">
+                                            <button onclick="changeImage('ecommerce-img-2', 0)" class="w-2 h-2 rounded-full bg-primary"></button>
+                                            <button onclick="changeImage('ecommerce-img-2', 1)" class="w-2 h-2 rounded-full bg-muted"></button>
+                                        </div>
+                                    </div>
+                                    <div class="space-y-4">
+                                        <div class="bg-primary/5 p-3 rounded-lg">
+                                            <h4 class="font-semibold text-primary mb-1">Niche</h4>
+                                            <p class="text-sm text-muted-foreground">Fashion & Clothing Store</p>
+                                        </div>
+                                        <div class="bg-orange-50 p-3 rounded-lg">
+                                            <h4 class="font-semibold text-orange-600 mb-1">Challenges</h4>
+                                            <p class="text-sm text-muted-foreground">Seasonal traffic fluctuations, mobile optimization issues, slow loading speeds</p>
+                                        </div>
+                                        <div class="read-more-content" id="ecommerce-2-more">
+                                            <div class="bg-blue-50 p-3 rounded-lg mb-4">
+                                                <h4 class="font-semibold text-blue-600 mb-1">Solution</h4>
+                                                <p class="text-sm text-muted-foreground">Mobile-first optimization, Core Web Vitals improvement, seasonal content strategy, image optimization</p>
+                                            </div>
+                                            <div class="bg-green-50 p-3 rounded-lg">
+                                                <h4 class="font-semibold text-green-600 mb-1">Results</h4>
+                                                <p class="text-sm text-muted-foreground">200% mobile traffic increase, 40% faster page loading, year-round consistent traffic growth</p>
+                                            </div>
+                                        </div>
+                                        <button onclick="toggleReadMore('ecommerce-2-more', this)" class="text-primary font-semibold hover:text-secondary transition-colors">
+                                            View Details <i class="fas fa-chevron-down ml-1"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Additional E-commerce Projects (samples) -->
+                            <div class="min-w-full lg:min-w-[400px] p-4">
+                                <div class="bg-card rounded-xl p-6 shadow-lg card-hover h-full">
+                                    <div class="project-image-slider mb-4">
+                                        <!-- Children playing with colorful educational toys -->
+                                        <img src="https://pixabay.com/get/gad20039ada89628f72407debc9ad2ad68d60a81c6dd769113e6d873af16a7746da451a1098620ff86e09a13dba2e58f05414be6b5d3e6856b37fa6dc295f1138_1280.jpg" alt="Educational toys collection" class="w-full h-48 object-cover rounded-lg" />
+                                    </div>
+                                    <div class="space-y-4">
+                                        <div class="bg-primary/5 p-3 rounded-lg">
+                                            <h4 class="font-semibold text-primary mb-1">Niche</h4>
+                                            <p class="text-sm text-muted-foreground">Educational Toys & Games</p>
+                                        </div>
+                                        <div class="bg-orange-50 p-3 rounded-lg">
+                                            <h4 class="font-semibold text-orange-600 mb-1">Challenges</h4>
+                                            <p class="text-sm text-muted-foreground">Parent-focused targeting, safety compliance keywords, competitive pricing visibility</p>
+                                        </div>
+                                        <button class="text-primary font-semibold hover:text-secondary transition-colors">
+                                            View Details <i class="fas fa-chevron-down ml-1"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex justify-center mt-6 space-x-4">
+                            <button onclick="slideProject('ecommerce', -1)" class="bg-primary text-white p-2 rounded-full hover:bg-primary/80 transition-colors">
+                                <i class="fas fa-chevron-left"></i>
+                            </button>
+                            <button onclick="slideProject('ecommerce', 1)" class="bg-primary text-white p-2 rounded-full hover:bg-primary/80 transition-colors">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Informational Sites Projects -->
+                <div class="project-category">
+                    <div class="flex items-center justify-between mb-8">
+                        <h3 class="text-3xl font-bold text-secondary">Informational Sites</h3>
+                        <span class="bg-secondary/10 text-secondary px-4 py-2 rounded-full font-semibold">4 Projects</span>
+                    </div>
+                    <div class="slider-container" id="info-slider">
+                        <div class="slider-track" id="info-track">
+                            <!-- Info Project 1 -->
+                            <div class="min-w-full lg:min-w-[400px] p-4">
+                                <div class="bg-card rounded-xl p-6 shadow-lg card-hover h-full">
+                                    <div class="project-image-slider mb-4">
+                                        <!-- Medical professionals in a modern hospital consultation room -->
+                                        <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Medical consultation room" class="w-full h-48 object-cover rounded-lg" />
+                                    </div>
+                                    <div class="space-y-4">
+                                        <div class="bg-secondary/5 p-3 rounded-lg">
+                                            <h4 class="font-semibold text-secondary mb-1">Niche</h4>
+                                            <p class="text-sm text-muted-foreground">Healthcare Information Portal</p>
+                                        </div>
+                                        <div class="bg-orange-50 p-3 rounded-lg">
+                                            <h4 class="font-semibold text-orange-600 mb-1">Challenges</h4>
+                                            <p class="text-sm text-muted-foreground">Medical content authority, YMYL compliance, technical medical terms optimization</p>
+                                        </div>
+                                        <button class="text-secondary font-semibold hover:text-primary transition-colors">
+                                            View Details <i class="fas fa-chevron-down ml-1"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Info Project 2 -->
+                            <div class="min-w-full lg:min-w-[400px] p-4">
+                                <div class="bg-card rounded-xl p-6 shadow-lg card-hover h-full">
+                                    <div class="project-image-slider mb-4">
+                                        <!-- Students studying in a modern library with laptops -->
+                                        <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Modern library study area" class="w-full h-48 object-cover rounded-lg" />
+                                    </div>
+                                    <div class="space-y-4">
+                                        <div class="bg-secondary/5 p-3 rounded-lg">
+                                            <h4 class="font-semibold text-secondary mb-1">Niche</h4>
+                                            <p class="text-sm text-muted-foreground">Educational Resource Platform</p>
+                                        </div>
+                                        <div class="bg-orange-50 p-3 rounded-lg">
+                                            <h4 class="font-semibold text-orange-600 mb-1">Challenges</h4>
+                                            <p class="text-sm text-muted-foreground">Student search intent, academic content optimization, seasonal traffic patterns</p>
+                                        </div>
+                                        <button class="text-secondary font-semibold hover:text-primary transition-colors">
+                                            View Details <i class="fas fa-chevron-down ml-1"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex justify-center mt-6 space-x-4">
+                            <button onclick="slideProject('info', -1)" class="bg-secondary text-white p-2 rounded-full hover:bg-secondary/80 transition-colors">
+                                <i class="fas fa-chevron-left"></i>
+                            </button>
+                            <button onclick="slideProject('info', 1)" class="bg-secondary text-white p-2 rounded-full hover:bg-secondary/80 transition-colors">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- YouTube SEO Projects -->
+                <div class="project-category">
+                    <div class="flex items-center justify-between mb-8">
+                        <h3 class="text-3xl font-bold text-red-600">YouTube SEO Projects</h3>
+                        <span class="bg-red-50 text-red-600 px-4 py-2 rounded-full font-semibold">3 Projects</span>
+                    </div>
+                    <div class="slider-container" id="youtube-slider">
+                        <div class="slider-track" id="youtube-track">
+                            <!-- YouTube Project 1 -->
+                            <div class="min-w-full lg:min-w-[400px] p-4">
+                                <div class="bg-card rounded-xl p-6 shadow-lg card-hover h-full">
+                                    <div class="project-image-slider mb-4">
+                                        <!-- Professional video recording setup with lights and camera -->
+                                        <img src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Professional video studio setup" class="w-full h-48 object-cover rounded-lg" />
+                                    </div>
+                                    <div class="space-y-4">
+                                        <div class="bg-red-50 p-3 rounded-lg">
+                                            <h4 class="font-semibold text-red-600 mb-1">Niche</h4>
+                                            <p class="text-sm text-muted-foreground">Educational Tech Channel</p>
+                                        </div>
+                                        <div class="bg-orange-50 p-3 rounded-lg">
+                                            <h4 class="font-semibold text-orange-600 mb-1">Challenges</h4>
+                                            <p class="text-sm text-muted-foreground">Low subscriber engagement, poor video discoverability, inconsistent upload schedule</p>
+                                        </div>
+                                        <button class="text-red-600 font-semibold hover:text-primary transition-colors">
+                                            View Details <i class="fas fa-chevron-down ml-1"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- YouTube Project 2 -->
+                            <div class="min-w-full lg:min-w-[400px] p-4">
+                                <div class="bg-card rounded-xl p-6 shadow-lg card-hover h-full">
+                                    <div class="project-image-slider mb-4">
+                                        <!-- Fitness instructor teaching in a bright modern gym -->
+                                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Modern fitness studio" class="w-full h-48 object-cover rounded-lg" />
+                                    </div>
+                                    <div class="space-y-4">
+                                        <div class="bg-red-50 p-3 rounded-lg">
+                                            <h4 class="font-semibold text-red-600 mb-1">Niche</h4>
+                                            <p class="text-sm text-muted-foreground">Fitness & Wellness Channel</p>
+                                        </div>
+                                        <div class="bg-orange-50 p-3 rounded-lg">
+                                            <h4 class="font-semibold text-orange-600 mb-1">Challenges</h4>
+                                            <p class="text-sm text-muted-foreground">Saturated fitness market, seasonal view fluctuations, audience retention issues</p>
+                                        </div>
+                                        <button class="text-red-600 font-semibold hover:text-primary transition-colors">
+                                            View Details <i class="fas fa-chevron-down ml-1"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex justify-center mt-6 space-x-4">
+                            <button onclick="slideProject('youtube', -1)" class="bg-red-600 text-white p-2 rounded-full hover:bg-red-500 transition-colors">
+                                <i class="fas fa-chevron-left"></i>
+                            </button>
+                            <button onclick="slideProject('youtube', 1)" class="bg-red-600 text-white p-2 rounded-full hover:bg-red-500 transition-colors">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SEO & Marketing Analysis Projects -->
+                <div class="project-category">
+                    <div class="flex items-center justify-between mb-8">
+                        <h3 class="text-3xl font-bold text-accent">SEO & Marketing Analysis</h3>
+                        <span class="bg-accent/10 text-accent px-4 py-2 rounded-full font-semibold">4 Projects</span>
+                    </div>
+                    <div class="slider-container" id="analysis-slider">
+                        <div class="slider-track" id="analysis-track">
+                            <!-- Analysis Project 1 -->
+                            <div class="min-w-full lg:min-w-[400px] p-4">
+                                <div class="bg-card rounded-xl p-6 shadow-lg card-hover h-full">
+                                    <div class="project-image-slider mb-4">
+                                        <!-- Data analytics dashboard with charts and graphs on multiple monitors -->
+                                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Analytics dashboard display" class="w-full h-48 object-cover rounded-lg" />
+                                    </div>
+                                    <div class="space-y-4">
+                                        <div class="bg-accent/5 p-3 rounded-lg">
+                                            <h4 class="font-semibold text-accent mb-1">Niche</h4>
+                                            <p class="text-sm text-muted-foreground">Multi-Site Performance Analysis</p>
+                                        </div>
+                                        <div class="bg-orange-50 p-3 rounded-lg">
+                                            <h4 class="font-semibold text-orange-600 mb-1">Challenges</h4>
+                                            <p class="text-sm text-muted-foreground">Complex data integration, cross-platform analytics, actionable insights extraction</p>
+                                        </div>
+                                        <button class="text-accent font-semibold hover:text-primary transition-colors">
+                                            View Details <i class="fas fa-chevron-down ml-1"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Analysis Project 2 -->
+                            <div class="min-w-full lg:min-w-[400px] p-4">
+                                <div class="bg-card rounded-xl p-6 shadow-lg card-hover h-full">
+                                    <div class="project-image-slider mb-4">
+                                        <!-- Team of marketers analyzing competitor strategies on whiteboard -->
+                                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Marketing strategy planning session" class="w-full h-48 object-cover rounded-lg" />
+                                    </div>
+                                    <div class="space-y-4">
+                                        <div class="bg-accent/5 p-3 rounded-lg">
+                                            <h4 class="font-semibold text-accent mb-1">Niche</h4>
+                                            <p class="text-sm text-muted-foreground">Competitor Analysis Framework</p>
+                                        </div>
+                                        <div class="bg-orange-50 p-3 rounded-lg">
+                                            <h4 class="font-semibold text-orange-600 mb-1">Challenges</h4>
+                                            <p class="text-sm text-muted-foreground">Market intelligence gathering, competitive gap analysis, strategic recommendations</p>
+                                        </div>
+                                        <button class="text-accent font-semibold hover:text-primary transition-colors">
+                                            View Details <i class="fas fa-chevron-down ml-1"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex justify-center mt-6 space-x-4">
+                            <button onclick="slideProject('analysis', -1)" class="bg-accent text-white p-2 rounded-full hover:bg-accent/80 transition-colors">
+                                <i class="fas fa-chevron-left"></i>
+                            </button>
+                            <button onclick="slideProject('analysis', 1)" class="bg-accent text-white p-2 rounded-full hover:bg-accent/80 transition-colors">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-16 bg-muted/30 section-reveal">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold mb-4">Skills & Expertise</h2>
+                <div class="w-24 h-1 bg-primary mx-auto mb-6"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Technical SEO -->
+                <div class="bg-card rounded-xl p-6 shadow-lg card-hover">
+                    <div class="text-center mb-4">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-cogs text-primary text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">Technical SEO</h3>
+                    </div>
+                    <div class="text-muted-foreground text-sm">
+                        <p class="mb-3">Website audits, schema markup, Core Web Vitals optimization</p>
+                        <div class="read-more-content" id="tech-seo-more">
+                            <ul class="list-disc list-inside space-y-1">
+                                <li>Crawl budget management</li>
+                                <li>XML sitemaps optimization</li>
+                                <li>Site speed optimization</li>
+                                <li>Mobile-first indexing</li>
+                            </ul>
+                        </div>
+                        <button onclick="toggleReadMore('tech-seo-more', this)" class="mt-3 text-primary font-semibold hover:text-secondary transition-colors">
+                            Read More <i class="fas fa-chevron-down ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Keyword Research -->
+                <div class="bg-card rounded-xl p-6 shadow-lg card-hover">
+                    <div class="text-center mb-4">
+                        <div class="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-search text-secondary text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">Keyword Research</h3>
+                    </div>
+                    <div class="text-muted-foreground text-sm">
+                        <p class="mb-3">SEMrush, Ahrefs, Google Keyword Planner, Ubersuggest</p>
+                        <div class="read-more-content" id="keyword-more">
+                            <ul class="list-disc list-inside space-y-1">
+                                <li>Competitive analysis</li>
+                                <li>Long-tail keyword strategy</li>
+                                <li>Search intent optimization</li>
+                                <li>Keyword gap analysis</li>
+                            </ul>
+                        </div>
+                        <button onclick="toggleReadMore('keyword-more', this)" class="mt-3 text-primary font-semibold hover:text-secondary transition-colors">
+                            Read More <i class="fas fa-chevron-down ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- YouTube SEO -->
+                <div class="bg-card rounded-xl p-6 shadow-lg card-hover">
+                    <div class="text-center mb-4">
+                        <div class="w-16 h-16 bg-red-50 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fab fa-youtube text-red-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">YouTube SEO</h3>
+                    </div>
+                    <div class="text-muted-foreground text-sm">
+                        <p class="mb-3">Metadata optimization, YouTube Analytics, engagement strategies</p>
+                        <div class="read-more-content" id="youtube-seo-more">
+                            <ul class="list-disc list-inside space-y-1">
+                                <li>Thumbnail optimization</li>
+                                <li>Playlist strategies</li>
+                                <li>Audience retention analysis</li>
+                                <li>Channel growth optimization</li>
+                            </ul>
+                        </div>
+                        <button onclick="toggleReadMore('youtube-seo-more', this)" class="mt-3 text-primary font-semibold hover:text-secondary transition-colors">
+                            Read More <i class="fas fa-chevron-down ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Analytics -->
+                <div class="bg-card rounded-xl p-6 shadow-lg card-hover">
+                    <div class="text-center mb-4">
+                        <div class="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-chart-line text-accent text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">Analytics & Reporting</h3>
+                    </div>
+                    <div class="text-muted-foreground text-sm">
+                        <p class="mb-3">GA4, Data Studio dashboards, A/B testing</p>
+                        <div class="read-more-content" id="analytics-more">
+                            <ul class="list-disc list-inside space-y-1">
+                                <li>Conversion tracking</li>
+                                <li>Custom reporting</li>
+                                <li>ROI analysis</li>
+                                <li>Performance monitoring</li>
+                            </ul>
+                        </div>
+                        <button onclick="toggleReadMore('analytics-more', this)" class="mt-3 text-primary font-semibold hover:text-secondary transition-colors">
+                            Read More <i class="fas fa-chevron-down ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- E-commerce SEO -->
+                <div class="bg-card rounded-xl p-6 shadow-lg card-hover">
+                    <div class="text-center mb-4">
+                        <div class="w-16 h-16 bg-orange-50 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-shopping-cart text-orange-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">E-commerce SEO</h3>
+                    </div>
+                    <div class="text-muted-foreground text-sm">
+                        <p class="mb-3">Product page optimization, structured data implementation</p>
+                        <div class="read-more-content" id="ecommerce-seo-more">
+                            <ul class="list-disc list-inside space-y-1">
+                                <li>Category page optimization</li>
+                                <li>Product schema markup</li>
+                                <li>Review optimization</li>
+                                <li>Local inventory SEO</li>
+                            </ul>
+                        </div>
+                        <button onclick="toggleReadMore('ecommerce-seo-more', this)" class="mt-3 text-primary font-semibold hover:text-secondary transition-colors">
+                            Read More <i class="fas fa-chevron-down ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Leadership -->
+                <div class="bg-card rounded-xl p-6 shadow-lg card-hover">
+                    <div class="text-center mb-4">
+                        <div class="w-16 h-16 bg-purple-50 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-users text-purple-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">Leadership & Management</h3>
+                    </div>
+                    <div class="text-muted-foreground text-sm">
+                        <p class="mb-3">Team leadership, project coordination, performance monitoring</p>
+                        <div class="read-more-content" id="leadership-more">
+                            <ul class="list-disc list-inside space-y-1">
+                                <li>Task delegation</li>
+                                <li>Client communication</li>
+                                <li>Performance tracking</li>
+                                <li>Strategic planning</li>
+                            </ul>
+                        </div>
+                        <button onclick="toggleReadMore('leadership-more', this)" class="mt-3 text-primary font-semibold hover:text-secondary transition-colors">
+                            Read More <i class="fas fa-chevron-down ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Achievements -->
+    <section class="py-16 section-reveal">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold mb-4">Key Achievements</h2>
+                <div class="w-24 h-1 bg-accent mx-auto mb-6"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-card rounded-xl p-6 shadow-lg card-hover text-center">
+                    <div class="text-4xl font-bold text-primary mb-2">50+</div>
+                    <div class="text-muted-foreground">Websites Optimized</div>
+                </div>
+                <div class="bg-card rounded-xl p-6 shadow-lg card-hover text-center">
+                    <div class="text-4xl font-bold text-secondary mb-2">285%</div>
+                    <div class="text-muted-foreground">Average Traffic Increase</div>
+                </div>
+                <div class="bg-card rounded-xl p-6 shadow-lg card-hover text-center">
+                    <div class="text-4xl font-bold text-accent mb-2">2+</div>
+                    <div class="text-muted-foreground">Years Experience</div>
+                </div>
+            </div>
+            <div class="mt-12 bg-card rounded-xl p-8 shadow-lg">
+                <div class="text-center mb-6">
+                    <h3 class="text-2xl font-bold mb-4">Notable Accomplishments</h3>
+                </div>
+                <div class="space-y-4 text-muted-foreground">
+                    <div class="flex items-start gap-3">
+                        <i class="fas fa-check-circle text-accent mt-1"></i>
+                        <p>Drove massive organic traffic growth for dozens of websites in both Saudi and Egyptian markets</p>
+                    </div>
+                    <div class="read-more-content" id="achievements-more">
+                        <div class="flex items-start gap-3 mb-4">
+                            <i class="fas fa-check-circle text-accent mt-1"></i>
+                            <p>Successfully optimized a wide range of niches including perfumes, tissues, clothing, fabrics, toys, service websites, and academies</p>
+                        </div>
+                        <div class="flex items-start gap-3 mb-4">
+                            <i class="fas fa-check-circle text-accent mt-1"></i>
+                            <p>Boosted YouTube growth in views, engagement, and subscribers through specialized SEO strategies</p>
+                        </div>
+                        <div class="flex items-start gap-3 mb-4">
+                            <i class="fas fa-check-circle text-accent mt-1"></i>
+                            <p>Delivered measurable ROI through advanced SEO frameworks and automation</p>
+                        </div>
+                        <div class="flex items-start gap-3 mb-4">
+                            <i class="fas fa-check-circle text-accent mt-1"></i>
+                            <p>Improved efficiency with SEO automation and Python scripts, saving time and scaling performance</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-accent mt-1"></i>
+                            <p>Recognized as a strong team leader, SEO Analyst, and technical support provider</p>
+                        </div>
+                    </div>
+                    <button onclick="toggleReadMore('achievements-more', this)" class="mt-4 text-primary font-semibold hover:text-secondary transition-colors">
+                        Read More <i class="fas fa-chevron-down ml-1"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Languages -->
+    <section class="py-16 bg-muted/30 section-reveal">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Education -->
+                <div>
+                    <h2 class="text-3xl font-bold mb-8">Education</h2>
+                    <div class="bg-card rounded-xl p-6 shadow-lg card-hover">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
+                                <i class="fas fa-graduation-cap text-primary"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="text-xl font-bold text-primary mb-2">Biomedical Engineering</h3>
+                                <p class="text-lg font-semibold text-secondary mb-2">Mansoura University</p>
+                                <p class="text-muted-foreground">Final Year (Level 4)</p>
+                                <div class="read-more-content mt-4" id="education-more">
+                                    <p class="text-muted-foreground text-sm">
+                                        Excelling academically in a challenging Biomedical Engineering program, which has strengthened my analytical thinking, problem-solving abilities, and technical expertise. This engineering background provides a unique perspective to SEO technical challenges and data analysis.
+                                    </p>
+                                </div>
+                                <button onclick="toggleReadMore('education-more', this)" class="mt-3 text-primary font-semibold hover:text-secondary transition-colors">
+                                    Read More <i class="fas fa-chevron-down ml-1"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Languages -->
+                <div>
+                    <h2 class="text-3xl font-bold mb-8">Languages</h2>
+                    <div class="space-y-4">
+                        <div class="bg-card rounded-xl p-6 shadow-lg card-hover">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-accent/10 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-language text-accent"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <h3 class="text-lg font-bold">Arabic</h3>
+                                    <p class="text-muted-foreground">Native Speaker</p>
+                                </div>
+                                <div class="text-right">
+                                    <div class="flex gap-1">
+                                        <div class="w-3 h-3 rounded-full bg-accent"></div>
+                                        <div class="w-3 h-3 rounded-full bg-accent"></div>
+                                        <div class="w-3 h-3 rounded-full bg-accent"></div>
+                                        <div class="w-3 h-3 rounded-full bg-accent"></div>
+                                        <div class="w-3 h-3 rounded-full bg-accent"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-card rounded-xl p-6 shadow-lg card-hover">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-globe text-primary"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <h3 class="text-lg font-bold">English</h3>
+                                    <p class="text-muted-foreground">Fluent (B1 Level)</p>
+                                    <div class="read-more-content mt-2" id="english-more">
+                                        <p class="text-muted-foreground text-sm">
+                                            Professional working proficiency in English, enabling effective communication with international clients and staying updated with global SEO trends and best practices.
+                                        </p>
+                                    </div>
+                                    <button onclick="toggleReadMore('english-more', this)" class="mt-2 text-primary font-semibold hover:text-secondary transition-colors text-sm">
+                                        Read More <i class="fas fa-chevron-down ml-1"></i>
+                                    </button>
+                                </div>
+                                <div class="text-right">
+                                    <div class="flex gap-1">
+                                        <div class="w-3 h-3 rounded-full bg-primary"></div>
+                                        <div class="w-3 h-3 rounded-full bg-primary"></div>
+                                        <div class="w-3 h-3 rounded-full bg-primary"></div>
+                                        <div class="w-3 h-3 rounded-full bg-primary"></div>
+                                        <div class="w-3 h-3 rounded-full bg-muted"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 gradient-bg text-white section-reveal">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold mb-4">Get In Touch</h2>
+                <div class="w-24 h-1 bg-white mx-auto mb-6"></div>
+                <p class="text-lg text-white/90 max-w-2xl mx-auto">
+                    Ready to boost your website's organic performance? Let's discuss how I can help drive your SEO success.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="bg-white/10 rounded-xl p-6 backdrop-blur-sm card-hover">
+                    <div class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-envelope text-white text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Email</h3>
+                    <p class="text-white/80">Youseffwaleeed@gmail.com</p>
+                </div>
+                <div class="bg-white/10 rounded-xl p-6 backdrop-blur-sm card-hover">
+                    <div class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-phone text-white text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Phone</h3>
+                    <p class="text-white/80">+20 115 1060 006</p>
+                </div>
+                <div class="bg-white/10 rounded-xl p-6 backdrop-blur-sm card-hover">
+                    <div class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fab fa-linkedin text-white text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">LinkedIn</h3>
+                    <a href="www.linkedin.com/in/yousef-waleed-974b31300" target="_blank" class="text-white/80 hover:text-white transition-colors">
+                        Connect with me
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-card border-t border-border py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <p class="text-muted-foreground">&copy; 2024 Youssef Waleed. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // TODO: Implement business logic, API calls, or state management
+        
+        // Scroll animations
+        (() => {
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('revealed');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.section-reveal').forEach(section => {
+                observer.observe(section);
+            });
+        })();
+
+        // Read More functionality
+        function toggleReadMore(contentId, button) {
+            const content = document.getElementById(contentId);
+            const icon = button.querySelector('i');
+            
+            if (content.classList.contains('expanded')) {
+                content.classList.remove('expanded');
+                button.innerHTML = 'Read More <i class="fas fa-chevron-down ml-1"></i>';
+            } else {
+                content.classList.add('expanded');
+                button.innerHTML = 'Read Less <i class="fas fa-chevron-up ml-1"></i>';
+            }
+        }
+
+        // Project slider functionality
+        const sliderStates = {
+            ecommerce: 0,
+            info: 0,
+            youtube: 0,
+            analysis: 0
+        };
+
+        function slideProject(category, direction) {
+            const track = document.getElementById(`${category}-track`);
+            const slides = track.children;
+            const maxIndex = slides.length - 1;
+            
+            sliderStates[category] += direction;
+            
+            if (sliderStates[category] < 0) {
+                sliderStates[category] = maxIndex;
+            } else if (sliderStates[category] > maxIndex) {
+                sliderStates[category] = 0;
+            }
+            
+            const translateX = -sliderStates[category] * 100;
+            track.style.transform = `translateX(${translateX}%)`;
+        }
+
+        // Image slider within projects
+        function changeImage(sliderId, imageIndex) {
+            const slider = document.getElementById(sliderId);
+            const track = slider.querySelector('.image-track');
+            const buttons = slider.querySelectorAll('button');
+            
+            // Update active button
+            buttons.forEach((btn, idx) => {
+                btn.className = idx === imageIndex 
+                    ? 'w-2 h-2 rounded-full bg-primary' 
+                    : 'w-2 h-2 rounded-full bg-muted';
+            });
+            
+            // Move track
+            track.style.transform = `translateX(-${imageIndex * 100}%)`;
+        }
+
+        // Initialize auto-sliding for project images
+        (() => {
+            const imageSliders = document.querySelectorAll('.project-image-slider');
+            imageSliders.forEach(slider => {
+                const buttons = slider.querySelectorAll('button');
+                if (buttons.length > 1) {
+                    let currentIndex = 0;
+                    setInterval(() => {
+                        currentIndex = (currentIndex + 1) % buttons.length;
+                        changeImage(slider.id, currentIndex);
+                    }, 4000);
+                }
+            });
+        })();
+
+        // Smooth scrolling for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

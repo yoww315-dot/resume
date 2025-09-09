@@ -1,0 +1,898 @@
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Youssef Waleed - YouTube SEO | SEO Analyst Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+    tailwind.config = {
+        theme: {
+            extend: {
+                borderRadius: {
+                    lg: "var(--radius)",
+                    md: "calc(var(--radius) - 2px)",
+                    sm: "calc(var(--radius) - 4px)",
+                },
+                colors: {
+                    background: "var(--background)",
+                    foreground: "var(--foreground)",
+                    card: {
+                        DEFAULT: "var(--card)",
+                        foreground: "var(--card-foreground)",
+                    },
+                    popover: {
+                        DEFAULT: "var(--popover)",
+                        foreground: "var(--popover-foreground)",
+                    },
+                    primary: {
+                        DEFAULT: "var(--primary)",
+                        foreground: "var(--primary-foreground)",
+                    },
+                    secondary: {
+                        DEFAULT: "var(--secondary)",
+                        foreground: "var(--secondary-foreground)",
+                    },
+                    muted: {
+                        DEFAULT: "var(--muted)",
+                        foreground: "var(--muted-foreground)",
+                    },
+                    accent: {
+                        DEFAULT: "var(--accent)",
+                        foreground: "var(--accent-foreground)",
+                    },
+                    destructive: {
+                        DEFAULT: "var(--destructive)",
+                        foreground: "var(--destructive-foreground)",
+                    },
+                    border: "var(--border)",
+                    input: "var(--input)",
+                    ring: "var(--ring)",
+                }
+            },
+            fontFamily: {
+                sans: ["Inter", "system-ui", "sans-serif"],
+            }
+        },
+    };
+    </script>
+    <style>
+        :root {
+            --background: hsl(210 40% 98%);
+            --foreground: hsl(222.2 84% 4.9%);
+            --card: hsl(0 0% 100%);
+            --card-foreground: hsl(222.2 84% 4.9%);
+            --popover: hsl(0 0% 100%);
+            --popover-foreground: hsl(222.2 84% 4.9%);
+            --primary: hsl(221.2 83.2% 53.3%);
+            --primary-foreground: hsl(210 40% 98%);
+            --secondary: hsl(210 40% 96%);
+            --secondary-foreground: hsl(222.2 84% 4.9%);
+            --muted: hsl(210 40% 96%);
+            --muted-foreground: hsl(215.4 16.3% 46.9%);
+            --accent: hsl(210 40% 96%);
+            --accent-foreground: hsl(222.2 84% 4.9%);
+            --destructive: hsl(0 84.2% 60.2%);
+            --destructive-foreground: hsl(210 40% 98%);
+            --border: hsl(214.3 31.8% 91.4%);
+            --input: hsl(214.3 31.8% 91.4%);
+            --ring: hsl(221.2 83.2% 53.3%);
+            --radius: 0.75rem;
+        }
+
+        .animate-fade-in {
+            animation: fadeIn 0.6s ease-out forwards;
+        }
+
+        .animate-slide-up {
+            animation: slideUp 0.8s ease-out forwards;
+        }
+
+        .animate-float {
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+
+        .skills-slider {
+            overflow-x: auto;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+        }
+
+        .skills-slider::-webkit-scrollbar {
+            display: none;
+        }
+
+        .gradient-bg {
+            background: linear-gradient(135deg, hsl(221.2 83.2% 53.3%) 0%, hsl(142.1 76.2% 36.3%) 100%);
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/heroicons@2.0.16/24/outline/index.js" type="module"></script>
+</head>
+<body class="bg-background text-foreground font-sans">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/80 backdrop-blur-md z-50 border-b border-border">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0">
+                    <h1 class="text-xl font-bold text-primary">Youssef Waleed</h1>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#about" class="hover:text-primary transition-colors duration-200">About</a>
+                        <a href="#experience" class="hover:text-primary transition-colors duration-200">Experience</a>
+                        <a href="#skills" class="hover:text-primary transition-colors duration-200">Skills</a>
+                        <a href="#projects" class="hover:text-primary transition-colors duration-200">Projects</a>
+                        <a href="#contact" class="hover:text-primary transition-colors duration-200">Contact</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg text-white pt-24 pb-16">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center animate-fade-in">
+                <h1 class="text-4xl md:text-6xl font-bold mb-4">Youssef Waleed</h1>
+                <p class="text-xl md:text-2xl mb-2 text-white/90">YouTube SEO | SEO Analyst</p>
+                <p class="text-lg text-white/80 mb-8">Mansoura, Egypt</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <a href="mailto:Youseffwaleeed@gmail.com" class="bg-white text-primary px-6 py-3 rounded-lg font-medium hover:bg-white/90 transition-colors duration-200">
+                        Get In Touch
+                    </a>
+                    <a href="#projects" class="border border-white text-white px-6 py-3 rounded-lg font-medium hover:bg-white/10 transition-colors duration-200">
+                        View Projects
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 animate-slide-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-foreground mb-4">About Me</h2>
+                <div class="w-24 h-1 bg-primary mx-auto"></div>
+            </div>
+            
+            <div class="bg-card rounded-xl p-8 shadow-lg">
+                <div class="text-muted-foreground leading-relaxed">
+                    <div class="about-content">
+                        <p class="mb-4">
+                            SEO Specialist with over 2 years of progressive experience in the Saudi and Egyptian markets, delivering high-impact SEO strategies for websites and YouTube channels. Experienced in both freelance and agency environments, with a proven track record of driving organic growth across multiple niches.
+                        </p>
+                        <div class="about-more hidden">
+                            <p class="mb-4">
+                                Beyond SEO, I have been a theatre actor and director for over 8 years, performing and directing in university theatre. This experience sharpened my communication, presentation, and leadership skills, which I apply daily in client meetings, teamwork, and time management.
+                            </p>
+                            <p class="mb-4">
+                                Excelling academically in a challenging Biomedical Engineering program further reflects my strong organizational and multitasking abilities. Currently, I am also learning Google Ads to become a well-rounded SEM specialist.
+                            </p>
+                        </div>
+                    </div>
+                    <button class="about-toggle text-primary font-medium hover:underline mt-4">Read More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-16 bg-secondary">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-foreground mb-4">Skills & Expertise</h2>
+                <div class="w-24 h-1 bg-primary mx-auto"></div>
+            </div>
+            
+            <div class="skills-slider flex space-x-6 pb-4">
+                <div class="bg-card rounded-xl p-6 min-w-80 shadow-lg card-hover">
+                    <h3 class="font-semibold text-lg mb-4 text-primary">Technical SEO</h3>
+                    <ul class="text-muted-foreground space-y-2">
+                        <li>• Website audits, schema markup</li>
+                        <li>• Core Web Vitals optimization</li>
+                        <li>• XML sitemaps, crawl budget management</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-card rounded-xl p-6 min-w-80 shadow-lg card-hover">
+                    <h3 class="font-semibold text-lg mb-4 text-primary">Content Strategy</h3>
+                    <ul class="text-muted-foreground space-y-2">
+                        <li>• E-E-A-T principles implementation</li>
+                        <li>• Featured snippets optimization</li>
+                        <li>• SEO-friendly content writing</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-card rounded-xl p-6 min-w-80 shadow-lg card-hover">
+                    <h3 class="font-semibold text-lg mb-4 text-primary">Analytics & Tools</h3>
+                    <ul class="text-muted-foreground space-y-2">
+                        <li>• GA4, Data Studio dashboards</li>
+                        <li>• SEMrush, Ahrefs, Screaming Frog</li>
+                        <li>• Python automation scripts</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-card rounded-xl p-6 min-w-80 shadow-lg card-hover">
+                    <h3 class="font-semibold text-lg mb-4 text-primary">YouTube SEO</h3>
+                    <ul class="text-muted-foreground space-y-2">
+                        <li>• Metadata optimization</li>
+                        <li>• YouTube Analytics</li>
+                        <li>• Engagement strategies</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-foreground mb-4">Professional Experience</h2>
+                <div class="w-24 h-1 bg-primary mx-auto"></div>
+            </div>
+            
+            <div class="space-y-8">
+                <div class="bg-card rounded-xl p-8 shadow-lg card-hover">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
+                        <h3 class="text-xl font-semibold text-foreground">Senior SEO Specialist | Digital Identity</h3>
+                        <span class="text-muted-foreground">Jun 2025 - Present</span>
+                    </div>
+                    <div class="experience-content">
+                        <p class="text-muted-foreground mb-4">Leading advanced SEO strategies across large-scale client projects. Providing technical support for all technical departments in addition to SEO.</p>
+                        <div class="experience-more hidden">
+                            <ul class="text-muted-foreground space-y-2">
+                                <li>• Conducting advanced keyword analysis and competitor research</li>
+                                <li>• Overseeing reporting, analytics, and optimization strategies</li>
+                                <li>• Driving measurable organic growth across all client accounts</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <button class="experience-toggle text-primary font-medium hover:underline mt-4">Read More</button>
+                </div>
+
+                <div class="bg-card rounded-xl p-8 shadow-lg card-hover">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
+                        <h3 class="text-xl font-semibold text-foreground">SEO Team Leader | Salasl Agency</h3>
+                        <span class="text-muted-foreground">Aug 2024 - Feb 2025</span>
+                    </div>
+                    <div class="experience-content">
+                        <p class="text-muted-foreground mb-4">Led a team of specialists and content creators to execute SEO strategies. Conducted technical audits and developed keyword strategies.</p>
+                        <div class="experience-more hidden">
+                            <ul class="text-muted-foreground space-y-2">
+                                <li>• Optimized e-commerce sites and tracked performance with GA4</li>
+                                <li>• Utilized SEMrush and Data Studio for comprehensive reporting</li>
+                                <li>• Optimized YouTube channels to increase views and engagement</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <button class="experience-toggle text-primary font-medium hover:underline mt-4">Read More</button>
+                </div>
+
+                <div class="bg-card rounded-xl p-8 shadow-lg card-hover">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
+                        <h3 class="text-xl font-semibold text-foreground">Freelance SEO Specialist</h3>
+                        <span class="text-muted-foreground">Apr 2024 - Present</span>
+                    </div>
+                    <div class="experience-content">
+                        <p class="text-muted-foreground mb-4">Providing SEO services for clients in both Saudi and Egyptian markets across diverse niches.</p>
+                        <div class="experience-more hidden">
+                            <ul class="text-muted-foreground space-y-2">
+                                <li>• Worked across e-commerce, service websites, and academies</li>
+                                <li>• Conducting comprehensive keyword research and on-page optimization</li>
+                                <li>• Delivering detailed performance reporting and analysis</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <button class="experience-toggle text-primary font-medium hover:underline mt-4">Read More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-16 bg-secondary">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-foreground mb-4">Featured Projects</h2>
+                <div class="w-24 h-1 bg-primary mx-auto"></div>
+            </div>
+            
+            <!-- Project Categories -->
+            <div class="mb-8">
+                <div class="flex flex-wrap justify-center gap-4">
+                    <button class="project-category-btn active bg-primary text-primary-foreground px-6 py-3 rounded-lg font-medium transition-colors duration-200" data-category="ecommerce">
+                        E-commerce Projects
+                    </button>
+                    <button class="project-category-btn bg-card text-card-foreground hover:bg-muted px-6 py-3 rounded-lg font-medium transition-colors duration-200" data-category="informational">
+                        Informational Sites
+                    </button>
+                    <button class="project-category-btn bg-card text-card-foreground hover:bg-muted px-6 py-3 rounded-lg font-medium transition-colors duration-200" data-category="youtube">
+                        YouTube SEO
+                    </button>
+                    <button class="project-category-btn bg-card text-card-foreground hover:bg-muted px-6 py-3 rounded-lg font-medium transition-colors duration-200" data-category="analysis">
+                        SEO & Marketing Analysis
+                    </button>
+                </div>
+            </div>
+
+            <!-- E-commerce Projects -->
+            <div class="project-category active" id="ecommerce">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-card rounded-xl overflow-hidden shadow-lg card-hover">
+                        <!-- A luxury perfume bottle display with elegant packaging -->
+                        <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Luxury perfume collection" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="font-semibold text-lg mb-2">Luxury Perfume Store</h3>
+                            <div class="project-content">
+                                <p class="text-muted-foreground mb-4">E-commerce perfume website targeting premium fragrance market.</p>
+                                <div class="project-more hidden">
+                                    <div class="space-y-3 text-sm">
+                                        <div><strong>Problems:</strong> Low organic visibility, poor product page rankings</div>
+                                        <div><strong>Challenges:</strong> High competition in luxury perfume niche</div>
+                                        <div><strong>Solutions:</strong> Implemented structured data, optimized product descriptions</div>
+                                        <div><strong>Results:</strong> 250% increase in organic traffic, improved SERP rankings</div>
+                                        <div><strong>Niche:</strong> Luxury Perfumes & Fragrances</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="project-toggle text-primary font-medium hover:underline mt-4">Read More</button>
+                        </div>
+                    </div>
+
+                    <div class="bg-card rounded-xl overflow-hidden shadow-lg card-hover">
+                        <!-- A clothing store interior with modern fashion displays -->
+                        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Modern clothing store interior" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="font-semibold text-lg mb-2">Fashion Retail Store</h3>
+                            <div class="project-content">
+                                <p class="text-muted-foreground mb-4">Online fashion store specializing in contemporary clothing.</p>
+                                <div class="project-more hidden">
+                                    <div class="space-y-3 text-sm">
+                                        <div><strong>Problems:</strong> Poor mobile performance, low conversion rates</div>
+                                        <div><strong>Challenges:</strong> Fast fashion market competition</div>
+                                        <div><strong>Solutions:</strong> Mobile optimization, enhanced UX, category restructuring</div>
+                                        <div><strong>Results:</strong> 180% mobile traffic increase, improved user engagement</div>
+                                        <div><strong>Niche:</strong> Contemporary Fashion & Apparel</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="project-toggle text-primary font-medium hover:underline mt-4">Read More</button>
+                        </div>
+                    </div>
+
+                    <div class="bg-card rounded-xl overflow-hidden shadow-lg card-hover">
+                        <!-- A children's toy store with colorful toys and games -->
+                        <img src="https://pixabay.com/get/g5fb15e7872e1b5d4a43025c24445a3488ee8372e061afa515e99d615d92c626fb3bbac7e7e8afc9014ea11286e496a58e78a979dab4c639f97b5364878b854c7_1280.jpg" alt="Children's toy store with colorful displays" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="font-semibold text-lg mb-2">Kids Toy Empire</h3>
+                            <div class="project-content">
+                                <p class="text-muted-foreground mb-4">E-commerce platform for children's toys and educational games.</p>
+                                <div class="project-more hidden">
+                                    <div class="space-y-3 text-sm">
+                                        <div><strong>Problems:</strong> Seasonal traffic fluctuations, low search visibility</div>
+                                        <div><strong>Challenges:</strong> Parent-focused keyword targeting</div>
+                                        <div><strong>Solutions:</strong> Seasonal content strategy, age-based categorization</div>
+                                        <div><strong>Results:</strong> 300% holiday season traffic boost, higher conversion rates</div>
+                                        <div><strong>Niche:</strong> Children's Toys & Educational Games</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="project-toggle text-primary font-medium hover:underline mt-4">Read More</button>
+                        </div>
+                    </div>
+
+                    <div class="bg-card rounded-xl overflow-hidden shadow-lg card-hover">
+                        <!-- A textile factory with colorful fabric rolls -->
+                        <img src="https://images.unsplash.com/photo-1586864387967-d02ef85d93e8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Textile factory with fabric rolls" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="font-semibold text-lg mb-2">Premium Fabrics Co.</h3>
+                            <div class="project-content">
+                                <p class="text-muted-foreground mb-4">B2B fabric supplier targeting fashion manufacturers.</p>
+                                <div class="project-more hidden">
+                                    <div class="space-y-3 text-sm">
+                                        <div><strong>Problems:</strong> Complex B2B buying process, technical specifications</div>
+                                        <div><strong>Challenges:</strong> Industry-specific terminology optimization</div>
+                                        <div><strong>Solutions:</strong> Technical content optimization, B2B keyword strategy</div>
+                                        <div><strong>Results:</strong> 200% increase in qualified leads, better industry visibility</div>
+                                        <div><strong>Niche:</strong> Textile Manufacturing & B2B Fabrics</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="project-toggle text-primary font-medium hover:underline mt-4">Read More</button>
+                        </div>
+                    </div>
+
+                    <div class="bg-card rounded-xl overflow-hidden shadow-lg card-hover">
+                        <!-- A tissue paper production facility with modern machinery -->
+                        <img src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Modern tissue paper production facility" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="font-semibold text-lg mb-2">Tissue Solutions Ltd</h3>
+                            <div class="project-content">
+                                <p class="text-muted-foreground mb-4">Industrial tissue paper manufacturer and distributor.</p>
+                                <div class="project-more hidden">
+                                    <div class="space-y-3 text-sm">
+                                        <div><strong>Problems:</strong> Low brand awareness, limited online presence</div>
+                                        <div><strong>Challenges:</strong> Commodity product differentiation</div>
+                                        <div><strong>Solutions:</strong> Content marketing, local SEO optimization</div>
+                                        <div><strong>Results:</strong> 150% local search visibility improvement</div>
+                                        <div><strong>Niche:</strong> Industrial Paper Products & Manufacturing</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="project-toggle text-primary font-medium hover:underline mt-4">Read More</button>
+                        </div>
+                    </div>
+
+                    <div class="bg-card rounded-xl overflow-hidden shadow-lg card-hover">
+                        <!-- A luxury watch collection display -->
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Luxury watch collection display" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="font-semibold text-lg mb-2">Timepiece Luxury</h3>
+                            <div class="project-content">
+                                <p class="text-muted-foreground mb-4">High-end watch retailer specializing in luxury timepieces.</p>
+                                <div class="project-more hidden">
+                                    <div class="space-y-3 text-sm">
+                                        <div><strong>Problems:</strong> High-value product optimization challenges</div>
+                                        <div><strong>Challenges:</strong> Trust signals for expensive items</div>
+                                        <div><strong>Solutions:</strong> Rich snippets, review optimization, brand authority building</div>
+                                        <div><strong>Results:</strong> 220% increase in high-value conversions</div>
+                                        <div><strong>Niche:</strong> Luxury Watches & Timepieces</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="project-toggle text-primary font-medium hover:underline mt-4">Read More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Informational Sites -->
+            <div class="project-category hidden" id="informational">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-card rounded-xl overflow-hidden shadow-lg card-hover">
+                        <!-- A modern medical facility with healthcare professionals -->
+                        <img src="https://pixabay.com/get/gdfc8720399e8ddad92b1988e094c24ba89f05e5904c96f2d275a5df3a9bd21ead78c52258fb0a1b5dcc5260ea7015d4d7dd3e53c627e1e0356c5802d4ada23c2_1280.jpg" alt="Modern medical facility" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="font-semibold text-lg mb-2">HealthCare Medical Center</h3>
+                            <div class="project-content">
+                                <p class="text-muted-foreground mb-4">Comprehensive healthcare information portal and medical services.</p>
+                                <div class="project-more hidden">
+                                    <div class="space-y-3 text-sm">
+                                        <div><strong>Problems:</strong> Medical content E-A-T requirements, complex information architecture</div>
+                                        <div><strong>Challenges:</strong> Health information accuracy and authority signals</div>
+                                        <div><strong>Solutions:</strong> Medical expert content review, YMYL optimization</div>
+                                        <div><strong>Results:</strong> 180% increase in medical query rankings</div>
+                                        <div><strong>Niche:</strong> Healthcare & Medical Information</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="project-toggle text-primary font-medium hover:underline mt-4">Read More</button>
+                        </div>
+                    </div>
+
+                    <div class="bg-card rounded-xl overflow-hidden shadow-lg card-hover">
+                        <!-- A legal office with law books and professional setting -->
+                        <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Professional law office interior" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="font-semibold text-lg mb-2">Legal Advisory Firm</h3>
+                            <div class="project-content">
+                                <p class="text-muted-foreground mb-4">Legal information resource and law firm services platform.</p>
+                                <div class="project-more hidden">
+                                    <div class="space-y-3 text-sm">
+                                        <div><strong>Problems:</strong> Complex legal terminology, local search optimization</div>
+                                        <div><strong>Challenges:</strong> High competition in legal services</div>
+                                        <div><strong>Solutions:</strong> Local SEO strategy, legal content optimization</div>
+                                        <div><strong>Results:</strong> 250% improvement in local legal queries</div>
+                                        <div><strong>Niche:</strong> Legal Services & Law Information</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="project-toggle text-primary font-medium hover:underline mt-4">Read More</button>
+                        </div>
+                    </div>
+
+                    <div class="bg-card rounded-xl overflow-hidden shadow-lg card-hover">
+                        <!-- A financial consulting office with modern technology -->
+                        <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Modern financial consulting office" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="font-semibold text-lg mb-2">Financial Advisory Portal</h3>
+                            <div class="project-content">
+                                <p class="text-muted-foreground mb-4">Comprehensive financial planning and investment guidance platform.</p>
+                                <div class="project-more hidden">
+                                    <div class="space-y-3 text-sm">
+                                        <div><strong>Problems:</strong> Financial content trustworthiness, YMYL compliance</div>
+                                        <div><strong>Challenges:</strong> Complex financial product explanations</div>
+                                        <div><strong>Solutions:</strong> Expert author bios, financial content optimization</div>
+                                        <div><strong>Results:</strong> 300% increase in financial planning traffic</div>
+                                        <div><strong>Niche:</strong> Financial Services & Investment Planning</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="project-toggle text-primary font-medium hover:underline mt-4">Read More</button>
+                        </div>
+                    </div>
+
+                    <div class="bg-card rounded-xl overflow-hidden shadow-lg card-hover">
+                        <!-- A real estate office with property listings displays -->
+                        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Real estate office with property displays" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="font-semibold text-lg mb-2">Real Estate Hub</h3>
+                            <div class="project-content">
+                                <p class="text-muted-foreground mb-4">Property information portal and real estate services platform.</p>
+                                <div class="project-more hidden">
+                                    <div class="space-y-3 text-sm">
+                                        <div><strong>Problems:</strong> Location-based content optimization, property data structure</div>
+                                        <div><strong>Challenges:</strong> Multiple location targeting, map optimization</div>
+                                        <div><strong>Solutions:</strong> Location pages optimization, property schema markup</div>
+                                        <div><strong>Results:</strong> 200% increase in local property searches</div>
+                                        <div><strong>Niche:</strong> Real Estate & Property Services</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="project-toggle text-primary font-medium hover:underline mt-4">Read More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- YouTube SEO -->
+            <div class="project-category hidden" id="youtube">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-card rounded-xl overflow-hidden shadow-lg card-hover">
+                        <!-- A modern cooking kitchen setup for video production -->
+                        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Modern cooking kitchen for video production" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="font-semibold text-lg mb-2">Culinary Master Chef</h3>
+                            <div class="project-content">
+                                <p class="text-muted-foreground mb-4">Cooking channel focusing on Middle Eastern and international cuisine.</p>
+                                <div class="project-more hidden">
+                                    <div class="space-y-3 text-sm">
+                                        <div><strong>Problems:</strong> Low video discovery, poor search rankings</div>
+                                        <div><strong>Challenges:</strong> High competition in cooking niche</div>
+                                        <div><strong>Solutions:</strong> Optimized titles, descriptions, custom thumbnails</div>
+                                        <div><strong>Results:</strong> 400% increase in organic views, 250% subscriber growth</div>
+                                        <div><strong>Niche:</strong> Cooking & Food Content</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="project-toggle text-primary font-medium hover:underline mt-4">Read More</button>
+                        </div>
+                    </div>
+
+                    <div class="bg-card rounded-xl overflow-hidden shadow-lg card-hover">
+                        <!-- A technology review setup with gadgets and lighting -->
+                        <img src="https://pixabay.com/get/gd7d9b413ec68e4cc335e316da4f29a57868491d70a48525cb23b09438f35bc1b7aba99c5e9505a33debcc30ef03ac3d48c09e50fd7a7055326b1c6e75c6cd4e2_1280.jpg" alt="Technology review setup with gadgets" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="font-semibold text-lg mb-2">Tech Reviews Pro</h3>
+                            <div class="project-content">
+                                <p class="text-muted-foreground mb-4">Technology review channel covering latest gadgets and software.</p>
+                                <div class="project-more hidden">
+                                    <div class="space-y-3 text-sm">
+                                        <div><strong>Problems:</strong> Late to market with reviews, low engagement</div>
+                                        <div><strong>Challenges:</strong> Competing with established tech reviewers</div>
+                                        <div><strong>Solutions:</strong> Unique angle content, trending topic optimization</div>
+                                        <div><strong>Results:</strong> 350% engagement rate improvement, trending videos</div>
+                                        <div><strong>Niche:</strong> Technology Reviews & Gadgets</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="project-toggle text-primary font-medium hover:underline mt-4">Read More</button>
+                        </div>
+                    </div>
+
+                    <div class="bg-card rounded-xl overflow-hidden shadow-lg card-hover">
+                        <!-- A fitness training studio with equipment and bright lighting -->
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Modern fitness training studio" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="font-semibold text-lg mb-2">Fitness Journey Hub</h3>
+                            <div class="project-content">
+                                <p class="text-muted-foreground mb-4">Fitness and wellness channel with workout routines and nutrition tips.</p>
+                                <div class="project-more hidden">
+                                    <div class="space-y-3 text-sm">
+                                        <div><strong>Problems:</strong> Seasonal fitness content performance, audience retention</div>
+                                        <div><strong>Challenges:</strong> Year-round engagement in fitness niche</div>
+                                        <div><strong>Solutions:</strong> Seasonal content calendar, playlist optimization</div>
+                                        <div><strong>Results:</strong> 280% watch time increase, consistent monthly growth</div>
+                                        <div><strong>Niche:</strong> Fitness & Wellness Content</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="project-toggle text-primary font-medium hover:underline mt-4">Read More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SEO & Marketing Analysis -->
+            <div class="project-category hidden" id="analysis">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-card rounded-xl overflow-hidden shadow-lg card-hover">
+                        <!-- A modern analytics dashboard displayed on multiple monitors -->
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Analytics dashboard on multiple monitors" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="font-semibold text-lg mb-2">E-commerce Giant Analysis</h3>
+                            <div class="project-content">
+                                <p class="text-muted-foreground mb-4">Comprehensive SEO audit and strategy for major e-commerce platform.</p>
+                                <div class="project-more hidden">
+                                    <div class="space-y-3 text-sm">
+                                        <div><strong>Problems:</strong> Complex site architecture, technical SEO issues</div>
+                                        <div><strong>Challenges:</strong> Large-scale optimization, multiple product categories</div>
+                                        <div><strong>Solutions:</strong> Technical audit, crawl optimization, automation implementation</div>
+                                        <div><strong>Results:</strong> 300% improvement in technical SEO score</div>
+                                        <div><strong>Niche:</strong> Large-scale E-commerce Analysis</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="project-toggle text-primary font-medium hover:underline mt-4">Read More</button>
+                        </div>
+                    </div>
+
+                    <div class="bg-card rounded-xl overflow-hidden shadow-lg card-hover">
+                        <!-- A competitive analysis workspace with charts and graphs -->
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Competitive analysis workspace with charts" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="font-semibold text-lg mb-2">Market Competition Study</h3>
+                            <div class="project-content">
+                                <p class="text-muted-foreground mb-4">In-depth competitor analysis for SaaS startup market positioning.</p>
+                                <div class="project-more hidden">
+                                    <div class="space-y-3 text-sm">
+                                        <div><strong>Problems:</strong> Unclear market positioning, competitor gap analysis</div>
+                                        <div><strong>Challenges:</strong> Fast-moving SaaS market, keyword opportunities</div>
+                                        <div><strong>Solutions:</strong> Comprehensive competitor research, gap analysis</div>
+                                        <div><strong>Results:</strong> Identified 500+ untapped keyword opportunities</div>
+                                        <div><strong>Niche:</strong> SaaS & Technology Market Analysis</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="project-toggle text-primary font-medium hover:underline mt-4">Read More</button>
+                        </div>
+                    </div>
+
+                    <div class="bg-card rounded-xl overflow-hidden shadow-lg card-hover">
+                        <!-- A data visualization workspace with multiple screens showing graphs -->
+                        <img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Data visualization workspace" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="font-semibold text-lg mb-2">Content Performance Analytics</h3>
+                            <div class="project-content">
+                                <p class="text-muted-foreground mb-4">Content strategy optimization through advanced analytics and user behavior analysis.</p>
+                                <div class="project-more hidden">
+                                    <div class="space-y-3 text-sm">
+                                        <div><strong>Problems:</strong> Content ROI measurement, user engagement tracking</div>
+                                        <div><strong>Challenges:</strong> Multi-channel content performance attribution</div>
+                                        <div><strong>Solutions:</strong> Advanced analytics setup, content scoring framework</div>
+                                        <div><strong>Results:</strong> 250% improvement in content engagement metrics</div>
+                                        <div><strong>Niche:</strong> Content Marketing & Analytics</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="project-toggle text-primary font-medium hover:underline mt-4">Read More</button>
+                        </div>
+                    </div>
+
+                    <div class="bg-card rounded-xl overflow-hidden shadow-lg card-hover">
+                        <!-- A technical SEO audit interface with code and performance metrics -->
+                        <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Technical SEO audit interface" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="font-semibold text-lg mb-2">Technical SEO Automation</h3>
+                            <div class="project-content">
+                                <p class="text-muted-foreground mb-4">Python-based automation system for large-scale technical SEO monitoring.</p>
+                                <div class="project-more hidden">
+                                    <div class="space-y-3 text-sm">
+                                        <div><strong>Problems:</strong> Manual technical auditing inefficiency, scale limitations</div>
+                                        <div><strong>Challenges:</strong> Complex automation requirements, data integration</div>
+                                        <div><strong>Solutions:</strong> Custom Python scripts, API integrations, automated reporting</div>
+                                        <div><strong>Results:</strong> 80% reduction in audit time, improved accuracy</div>
+                                        <div><strong>Niche:</strong> Technical SEO & Automation</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="project-toggle text-primary font-medium hover:underline mt-4">Read More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-foreground mb-4">Get In Touch</h2>
+                <div class="w-24 h-1 bg-primary mx-auto"></div>
+            </div>
+            
+            <div class="max-w-2xl mx-auto text-center">
+                <p class="text-muted-foreground mb-8 text-lg">
+                    Ready to boost your website's organic visibility? Let's discuss how I can help drive meaningful growth for your business.
+                </p>
+                <div class="space-y-4">
+                    <a href="mailto:Youseffwaleeed@gmail.com" class="inline-flex items-center text-primary hover:underline text-lg">
+                        <svg class="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                        </svg>
+                        Youseffwaleeed@gmail.com
+                    </a>
+                    <div class="flex justify-center">
+                        <span class="text-muted-foreground">+20 115 1060 006</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-foreground text-white py-8">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <p>&copy; 2024 Youssef Waleed. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (function() {
+            // Read More functionality for About section
+            const aboutToggle = document.querySelector('.about-toggle');
+            const aboutMore = document.querySelector('.about-more');
+            
+            aboutToggle.addEventListener('click', function() {
+                if (aboutMore.classList.contains('hidden')) {
+                    aboutMore.classList.remove('hidden');
+                    aboutToggle.textContent = 'Read Less';
+                } else {
+                    aboutMore.classList.add('hidden');
+                    aboutToggle.textContent = 'Read More';
+                }
+            });
+
+            // Read More functionality for Experience sections
+            const experienceToggles = document.querySelectorAll('.experience-toggle');
+            experienceToggles.forEach(toggle => {
+                toggle.addEventListener('click', function() {
+                    const moreContent = this.previousElementSibling.querySelector('.experience-more');
+                    if (moreContent.classList.contains('hidden')) {
+                        moreContent.classList.remove('hidden');
+                        this.textContent = 'Read Less';
+                    } else {
+                        moreContent.classList.add('hidden');
+                        this.textContent = 'Read More';
+                    }
+                });
+            });
+
+            // Read More functionality for Project cards
+            const projectToggles = document.querySelectorAll('.project-toggle');
+            projectToggles.forEach(toggle => {
+                toggle.addEventListener('click', function() {
+                    const moreContent = this.previousElementSibling.querySelector('.project-more');
+                    if (moreContent.classList.contains('hidden')) {
+                        moreContent.classList.remove('hidden');
+                        this.textContent = 'Read Less';
+                    } else {
+                        moreContent.classList.add('hidden');
+                        this.textContent = 'Read More';
+                    }
+                });
+            });
+
+            // Project category switching
+            const categoryBtns = document.querySelectorAll('.project-category-btn');
+            const projectCategories = document.querySelectorAll('.project-category');
+            
+            categoryBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const category = this.dataset.category;
+                    
+                    // Update button styles
+                    categoryBtns.forEach(b => {
+                        b.classList.remove('active', 'bg-primary', 'text-primary-foreground');
+                        b.classList.add('bg-card', 'text-card-foreground', 'hover:bg-muted');
+                    });
+                    this.classList.add('active', 'bg-primary', 'text-primary-foreground');
+                    this.classList.remove('bg-card', 'text-card-foreground', 'hover:bg-muted');
+                    
+                    // Show/hide project categories
+                    projectCategories.forEach(cat => {
+                        if (cat.id === category) {
+                            cat.classList.remove('hidden');
+                            cat.classList.add('active');
+                        } else {
+                            cat.classList.add('hidden');
+                            cat.classList.remove('active');
+                        }
+                    });
+                });
+            });
+
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+
+            // Skills slider auto-scroll
+            const skillsSlider = document.querySelector('.skills-slider');
+            let isScrolling = false;
+            
+            function autoScroll() {
+                if (!isScrolling) {
+                    const scrollAmount = skillsSlider.scrollLeft + 320;
+                    const maxScroll = skillsSlider.scrollWidth - skillsSlider.clientWidth;
+                    
+                    if (scrollAmount >= maxScroll) {
+                        skillsSlider.scrollTo({ left: 0, behavior: 'smooth' });
+                    } else {
+                        skillsSlider.scrollTo({ left: scrollAmount, behavior: 'smooth' });
+                    }
+                }
+            }
+
+            // Auto-scroll every 4 seconds
+            setInterval(autoScroll, 4000);
+
+            // Pause auto-scroll when user interacts
+            skillsSlider.addEventListener('mouseenter', () => isScrolling = true);
+            skillsSlider.addEventListener('mouseleave', () => isScrolling = false);
+            skillsSlider.addEventListener('touchstart', () => isScrolling = true);
+            skillsSlider.addEventListener('touchend', () => {
+                setTimeout(() => isScrolling = false, 2000);
+            });
+
+            // Intersection Observer for animations
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate-fade-in');
+                    }
+                });
+            }, observerOptions);
+
+            // Observe all cards and sections
+            document.querySelectorAll('.card-hover, .bg-card').forEach(el => {
+                observer.observe(el);
+            });
+
+        })();
+    </script>
+</body>
+</html>

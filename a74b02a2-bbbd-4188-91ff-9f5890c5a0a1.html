@@ -1,0 +1,993 @@
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Youssef Waleed - SEO Specialist Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+    tailwind.config = {
+        theme: {
+            extend: {
+                borderRadius: {
+                    lg: "var(--radius)",
+                    md: "calc(var(--radius) - 2px)",
+                    sm: "calc(var(--radius) - 4px)",
+                },
+                colors: {
+                    background: "var(--background)",
+                    foreground: "var(--foreground)",
+                    card: {
+                        DEFAULT: "var(--card)",
+                        foreground: "var(--card-foreground)",
+                    },
+                    primary: {
+                        DEFAULT: "var(--primary)",
+                        foreground: "var(--primary-foreground)",
+                    },
+                    secondary: {
+                        DEFAULT: "var(--secondary)",
+                        foreground: "var(--secondary-foreground)",
+                    },
+                    muted: {
+                        DEFAULT: "var(--muted)",
+                        foreground: "var(--muted-foreground)",
+                    },
+                    accent: {
+                        DEFAULT: "var(--accent)",
+                        foreground: "var(--accent-foreground)",
+                    },
+                    border: "var(--border)",
+                    ring: "var(--ring)",
+                },
+                fontFamily: {
+                    sans: ["Inter", "system-ui", "sans-serif"],
+                }
+            },
+        }
+    };
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --background: hsl(210 40% 98%);
+            --foreground: hsl(222.2 84% 4.9%);
+            --card: hsl(0 0% 100%);
+            --card-foreground: hsl(222.2 84% 4.9%);
+            --primary: hsl(214 100% 35%);
+            --primary-foreground: hsl(210 40% 98%);
+            --secondary: hsl(158 64% 52%);
+            --secondary-foreground: hsl(210 40% 98%);
+            --muted: hsl(210 40% 96%);
+            --muted-foreground: hsl(215.4 16.3% 46.9%);
+            --accent: hsl(20 91% 48%);
+            --accent-foreground: hsl(210 40% 98%);
+            --border: hsl(214.3 31.8% 91.4%);
+            --ring: hsl(214 100% 35%);
+            --radius: 0.75rem;
+        }
+        
+        .animate-fade-in {
+            animation: fadeIn 0.6s ease-out forwards;
+        }
+        
+        .animate-slide-up {
+            animation: slideUp 0.8s ease-out forwards;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .project-card {
+            transition: all 0.3s ease;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        .skill-tag {
+            transition: all 0.3s ease;
+        }
+        
+        .skill-tag:hover {
+            transform: scale(1.05);
+            background: hsl(214 100% 35%);
+            color: hsl(210 40% 98%);
+        }
+        
+        .timeline-item {
+            position: relative;
+            padding-left: 2rem;
+        }
+        
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0.5rem;
+            width: 12px;
+            height: 12px;
+            background: hsl(214 100% 35%);
+            border-radius: 50%;
+            box-shadow: 0 0 0 4px hsl(210 40% 98%);
+        }
+        
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            left: 5px;
+            top: 1.5rem;
+            width: 2px;
+            height: calc(100% - 1rem);
+            background: hsl(214.3 31.8% 91.4%);
+        }
+        
+        .timeline-item:last-child::after {
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-background text-foreground font-sans">
+    <!-- Header Section -->
+    <header class="bg-card shadow-sm sticky top-0 z-50">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center text-primary-foreground font-bold text-lg">
+                        YW
+                    </div>
+                    <span class="text-xl font-semibold">Youssef Waleed</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="text-muted-foreground hover:text-primary transition-colors">About</a>
+                    <a href="#experience" class="text-muted-foreground hover:text-primary transition-colors">Experience</a>
+                    <a href="#projects" class="text-muted-foreground hover:text-primary transition-colors">Projects</a>
+                    <a href="#contact" class="text-muted-foreground hover:text-primary transition-colors">Contact</a>
+                </div>
+                <button class="md:hidden p-2">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-br from-primary via-primary to-secondary py-20 animate-fade-in">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="max-w-3xl mx-auto">
+                <!-- Professional headshot placeholder -->
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=300&h=300" 
+                     alt="Youssef Waleed - SEO Specialist" 
+                     class="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-white shadow-xl object-cover" />
+                <h1 class="text-4xl md:text-6xl font-bold text-primary-foreground mb-4">
+                    Youssef Waleed
+                </h1>
+                <p class="text-xl md:text-2xl text-primary-foreground/90 mb-6">
+                    Senior SEO Specialist & Digital Marketing Expert
+                </p>
+                <p class="text-lg text-primary-foreground/80 mb-8 max-w-2xl mx-auto">
+                    2+ years driving organic growth across Saudi & Egyptian markets with expertise in technical SEO, YouTube optimization, and data-driven strategies.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#projects" class="bg-accent text-accent-foreground px-8 py-3 rounded-lg font-semibold hover:bg-accent/90 transition-colors inline-flex items-center justify-center">
+                        <i class="fas fa-briefcase mr-2"></i>
+                        View Projects
+                    </a>
+                    <a href="#contact" class="bg-white/20 text-primary-foreground px-8 py-3 rounded-lg font-semibold hover:bg-white/30 transition-colors inline-flex items-center justify-center">
+                        <i class="fas fa-envelope mr-2"></i>
+                        Get In Touch
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 animate-slide-up">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-foreground mb-4">About Me</h2>
+                <div class="w-24 h-1 bg-primary mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <div class="bg-card p-8 rounded-xl shadow-lg">
+                        <div id="about-short" class="space-y-4">
+                            <p class="text-lg text-muted-foreground leading-relaxed">
+                                SEO Specialist with over 2 years of progressive experience in the Saudi and Egyptian markets, delivering high-impact SEO strategies for websites and YouTube channels.
+                            </p>
+                            <p class="text-lg text-muted-foreground leading-relaxed">
+                                Experienced in both freelance and agency environments, with a proven track record of driving organic growth across multiple niches...
+                            </p>
+                        </div>
+                        
+                        <div id="about-full" class="space-y-4 hidden">
+                            <p class="text-lg text-muted-foreground leading-relaxed">
+                                SEO Specialist with over 2 years of progressive experience in the Saudi and Egyptian markets, delivering high-impact SEO strategies for websites and YouTube channels.
+                            </p>
+                            <p class="text-lg text-muted-foreground leading-relaxed">
+                                Experienced in both freelance and agency environments, with a proven track record of driving organic growth across multiple niches. Beyond SEO, I have been a theatre actor and director for over 8 years, performing and directing in university theatre.
+                            </p>
+                            <p class="text-lg text-muted-foreground leading-relaxed">
+                                This experience sharpened my communication, presentation, and leadership skills, which I apply daily in client meetings, teamwork, and time management. Excelling academically in a challenging Biomedical Engineering program further reflects my strong organizational and multitasking abilities.
+                            </p>
+                            <p class="text-lg text-muted-foreground leading-relaxed">
+                                Currently, I am also learning Google Ads to become a well-rounded SEM specialist.
+                            </p>
+                        </div>
+                        
+                        <button onclick="toggleAbout()" id="about-toggle" class="mt-4 text-primary hover:text-primary/80 font-semibold transition-colors">
+                            Read More <i class="fas fa-chevron-down ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="space-y-8">
+                    <div class="bg-card p-6 rounded-xl shadow-lg">
+                        <h3 class="text-xl font-semibold mb-4 flex items-center">
+                            <i class="fas fa-map-marker-alt text-primary mr-3"></i>
+                            Contact Information
+                        </h3>
+                        <div class="space-y-3 text-muted-foreground">
+                            <p><strong>Location:</strong> Mansoura, Dikernis, Egypt</p>
+                            <p><strong>Phone:</strong> +20 115 1060 006</p>
+                            <p><strong>Email:</strong> Youseffwaleeed@gmail.com</p>
+                            <p><strong>LinkedIn:</strong> Available upon request</p>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-card p-6 rounded-xl shadow-lg">
+                        <h3 class="text-xl font-semibold mb-4 flex items-center">
+                            <i class="fas fa-graduation-cap text-secondary mr-3"></i>
+                            Education
+                        </h3>
+                        <p class="text-muted-foreground">
+                            <strong>Biomedical Engineering</strong><br>
+                            Mansoura University, Level 4 (Final Year)
+                        </p>
+                    </div>
+                    
+                    <div class="bg-card p-6 rounded-xl shadow-lg">
+                        <h3 class="text-xl font-semibold mb-4 flex items-center">
+                            <i class="fas fa-language text-accent mr-3"></i>
+                            Languages
+                        </h3>
+                        <div class="space-y-2 text-muted-foreground">
+                            <p><strong>Arabic:</strong> Native</p>
+                            <p><strong>English:</strong> Fluent (B1 level)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="py-20 bg-muted">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-foreground mb-4">Skills & Expertise</h2>
+                <div class="w-24 h-1 bg-primary mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-card p-6 rounded-xl shadow-lg">
+                    <div class="text-center mb-4">
+                        <i class="fas fa-cogs text-4xl text-primary mb-3"></i>
+                        <h3 class="text-xl font-semibold">Technical SEO</h3>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Website Audits</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Schema Markup</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Core Web Vitals</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">XML Sitemaps</span>
+                    </div>
+                </div>
+                
+                <div class="bg-card p-6 rounded-xl shadow-lg">
+                    <div class="text-center mb-4">
+                        <i class="fas fa-search text-4xl text-secondary mb-3"></i>
+                        <h3 class="text-xl font-semibold">Keyword Research</h3>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">SEMrush</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Ahrefs</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Google Keyword Planner</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Ubersuggest</span>
+                    </div>
+                </div>
+                
+                <div class="bg-card p-6 rounded-xl shadow-lg">
+                    <div class="text-center mb-4">
+                        <i class="fab fa-youtube text-4xl text-accent mb-3"></i>
+                        <h3 class="text-xl font-semibold">YouTube SEO</h3>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Metadata Optimization</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">YouTube Analytics</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Engagement Strategies</span>
+                    </div>
+                </div>
+                
+                <div class="bg-card p-6 rounded-xl shadow-lg">
+                    <div class="text-center mb-4">
+                        <i class="fas fa-shopping-cart text-4xl text-primary mb-3"></i>
+                        <h3 class="text-xl font-semibold">E-commerce SEO</h3>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Product Pages</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Structured Data</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Category Optimization</span>
+                    </div>
+                </div>
+                
+                <div class="bg-card p-6 rounded-xl shadow-lg">
+                    <div class="text-center mb-4">
+                        <i class="fas fa-chart-line text-4xl text-secondary mb-3"></i>
+                        <h3 class="text-xl font-semibold">Analytics</h3>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">GA4</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Data Studio</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">A/B Testing</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Heatmaps</span>
+                    </div>
+                </div>
+                
+                <div class="bg-card p-6 rounded-xl shadow-lg">
+                    <div class="text-center mb-4">
+                        <i class="fas fa-code text-4xl text-accent mb-3"></i>
+                        <h3 class="text-xl font-semibold">Automation</h3>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Python Scripts</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">APIs</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">SERP Scraping</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Bulk Data Collection</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-foreground mb-4">Professional Experience</h2>
+                <div class="w-24 h-1 bg-primary mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="max-w-4xl mx-auto">
+                <div class="space-y-8">
+                    <!-- Current Position -->
+                    <div class="timeline-item bg-card p-8 rounded-xl shadow-lg">
+                        <div class="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
+                            <div>
+                                <h3 class="text-xl font-semibold text-foreground">Senior SEO Specialist & Technical Support</h3>
+                                <p class="text-primary font-medium">Digital Identity</p>
+                            </div>
+                            <span class="text-sm text-muted-foreground bg-muted px-3 py-1 rounded-full mt-2 md:mt-0">Jun 2025 - Present</span>
+                        </div>
+                        <ul class="text-muted-foreground space-y-2">
+                            <li>• Leading advanced SEO strategies across large-scale client projects</li>
+                            <li>• Providing technical support for all technical departments in addition to SEO</li>
+                            <li>• Conducting advanced keyword analysis and competitor research</li>
+                            <li>• Overseeing reporting, analytics, and optimization strategies across departments</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Previous Positions -->
+                    <div class="timeline-item bg-card p-8 rounded-xl shadow-lg">
+                        <div class="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
+                            <div>
+                                <h3 class="text-xl font-semibold text-foreground">SEO Team Leader & YouTube SEO Specialist</h3>
+                                <p class="text-primary font-medium">Salasl Agency</p>
+                            </div>
+                            <span class="text-sm text-muted-foreground bg-muted px-3 py-1 rounded-full mt-2 md:mt-0">Aug 2024 - Feb 2025</span>
+                        </div>
+                        <ul class="text-muted-foreground space-y-2">
+                            <li>• Led a team of specialists and content creators to execute SEO strategies</li>
+                            <li>• Conducted technical audits and developed keyword strategies</li>
+                            <li>• Optimized e-commerce sites and YouTube channels</li>
+                            <li>• Tracked performance with GA4, SEMrush, and Data Studio</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="timeline-item bg-card p-8 rounded-xl shadow-lg">
+                        <div class="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
+                            <div>
+                                <h3 class="text-xl font-semibold text-foreground">Freelance SEO Specialist</h3>
+                                <p class="text-primary font-medium">Independent</p>
+                            </div>
+                            <span class="text-sm text-muted-foreground bg-muted px-3 py-1 rounded-full mt-2 md:mt-0">Apr 2024 - Present</span>
+                        </div>
+                        <ul class="text-muted-foreground space-y-2">
+                            <li>• Providing SEO services for clients in Saudi and Egyptian markets</li>
+                            <li>• Working across diverse niches including e-commerce and service websites</li>
+                            <li>• Conducting comprehensive keyword research and optimization</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="timeline-item bg-card p-8 rounded-xl shadow-lg">
+                        <div class="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
+                            <div>
+                                <h3 class="text-xl font-semibold text-foreground">Junior SEO Specialist</h3>
+                                <p class="text-primary font-medium">Salasl Agency</p>
+                            </div>
+                            <span class="text-sm text-muted-foreground bg-muted px-3 py-1 rounded-full mt-2 md:mt-0">Mar 2024 - Aug 2024</span>
+                        </div>
+                        <ul class="text-muted-foreground space-y-2">
+                            <li>• Conducted keyword research and competitor analysis</li>
+                            <li>• Optimized website structure, metadata, and content</li>
+                            <li>• Applied Python for SERP scraping & analyzing site data</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-muted">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-foreground mb-4">Portfolio Projects</h2>
+                <div class="w-24 h-1 bg-primary mx-auto rounded-full"></div>
+                <p class="text-lg text-muted-foreground mt-4 max-w-2xl mx-auto">
+                    Explore my comprehensive SEO and digital marketing projects across various industries and platforms.
+                </p>
+            </div>
+            
+            <!-- Project Categories Tabs -->
+            <div class="flex flex-wrap justify-center gap-4 mb-12">
+                <button onclick="showProjectCategory('ecommerce')" 
+                        class="project-tab active px-6 py-3 bg-primary text-primary-foreground rounded-lg font-semibold transition-colors">
+                    E-commerce <span class="ml-2 bg-white/20 px-2 py-1 rounded-full text-xs">11</span>
+                </button>
+                <button onclick="showProjectCategory('informational')" 
+                        class="project-tab px-6 py-3 bg-card text-foreground rounded-lg font-semibold hover:bg-primary hover:text-primary-foreground transition-colors">
+                    Informational Sites <span class="ml-2 bg-muted px-2 py-1 rounded-full text-xs">4</span>
+                </button>
+                <button onclick="showProjectCategory('youtube')" 
+                        class="project-tab px-6 py-3 bg-card text-foreground rounded-lg font-semibold hover:bg-primary hover:text-primary-foreground transition-colors">
+                    YouTube SEO <span class="ml-2 bg-muted px-2 py-1 rounded-full text-xs">3</span>
+                </button>
+                <button onclick="showProjectCategory('analysis')" 
+                        class="project-tab px-6 py-3 bg-card text-foreground rounded-lg font-semibold hover:bg-primary hover:text-primary-foreground transition-colors">
+                    SEO & Marketing Analysis <span class="ml-2 bg-muted px-2 py-1 rounded-full text-xs">4</span>
+                </button>
+            </div>
+            
+            <!-- E-commerce Projects -->
+            <div id="ecommerce-projects" class="project-category">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Project 1 -->
+                    <div class="project-card bg-card rounded-xl shadow-lg overflow-hidden" data-mock="true">
+                        <!-- Luxury perfume bottles display -->
+                        <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=300" 
+                             alt="Luxury perfume collection" class="w-full h-48 object-cover" />
+                        <div class="p-6">
+                            <div class="flex items-center justify-between mb-3">
+                                <h3 class="text-lg font-semibold">Luxury Perfumes Store</h3>
+                                <span class="bg-primary/10 text-primary px-2 py-1 rounded-full text-xs font-medium">Perfumes</span>
+                            </div>
+                            <div class="space-y-3 text-sm text-muted-foreground">
+                                <div>
+                                    <strong class="text-foreground">Problems:</strong> Low organic visibility, poor product page optimization
+                                </div>
+                                <div>
+                                    <strong class="text-foreground">Solutions:</strong> Technical SEO audit, schema markup implementation, keyword optimization
+                                </div>
+                                <div>
+                                    <strong class="text-foreground">Results:</strong> 150% increase in organic traffic, 40% boost in conversions
+                                </div>
+                            </div>
+                            <button class="mt-4 text-primary hover:text-primary/80 font-medium text-sm">
+                                View Details <i class="fas fa-arrow-right ml-1"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 2 -->
+                    <div class="project-card bg-card rounded-xl shadow-lg overflow-hidden" data-mock="true">
+                        <!-- Clothing fashion store display -->
+                        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=300" 
+                             alt="Fashion clothing store" class="w-full h-48 object-cover" />
+                        <div class="p-6">
+                            <div class="flex items-center justify-between mb-3">
+                                <h3 class="text-lg font-semibold">Fashion Boutique</h3>
+                                <span class="bg-secondary/10 text-secondary px-2 py-1 rounded-full text-xs font-medium">Clothing</span>
+                            </div>
+                            <div class="space-y-3 text-sm text-muted-foreground">
+                                <div>
+                                    <strong class="text-foreground">Problems:</strong> High bounce rate, poor mobile experience
+                                </div>
+                                <div>
+                                    <strong class="text-foreground">Solutions:</strong> Core Web Vitals optimization, mobile-first indexing
+                                </div>
+                                <div>
+                                    <strong class="text-foreground">Results:</strong> 60% reduction in bounce rate, improved SERP rankings
+                                </div>
+                            </div>
+                            <button class="mt-4 text-primary hover:text-primary/80 font-medium text-sm">
+                                View Details <i class="fas fa-arrow-right ml-1"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 3 -->
+                    <div class="project-card bg-card rounded-xl shadow-lg overflow-hidden" data-mock="true">
+                        <!-- Children's toys collection -->
+                        <img src="https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=300" 
+                             alt="Children toys collection" class="w-full h-48 object-cover" />
+                        <div class="p-6">
+                            <div class="flex items-center justify-between mb-3">
+                                <h3 class="text-lg font-semibold">Kids Toy Store</h3>
+                                <span class="bg-accent/10 text-accent px-2 py-1 rounded-full text-xs font-medium">Toys</span>
+                            </div>
+                            <div class="space-y-3 text-sm text-muted-foreground">
+                                <div>
+                                    <strong class="text-foreground">Problems:</strong> Seasonal traffic fluctuations, low conversion rates
+                                </div>
+                                <div>
+                                    <strong class="text-foreground">Solutions:</strong> Seasonal content strategy, enhanced product descriptions
+                                </div>
+                                <div>
+                                    <strong class="text-foreground">Results:</strong> 200% traffic increase during peak seasons
+                                </div>
+                            </div>
+                            <button class="mt-4 text-primary hover:text-primary/80 font-medium text-sm">
+                                View Details <i class="fas fa-arrow-right ml-1"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Placeholder cards for remaining 8 projects -->
+                    <div class="project-card bg-card rounded-xl shadow-lg overflow-hidden opacity-60" data-mock="true">
+                        <div class="w-full h-48 bg-muted flex items-center justify-center">
+                            <i class="fas fa-plus text-4xl text-muted-foreground"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-semibold text-muted-foreground">Project Slot 4</h3>
+                            <p class="text-sm text-muted-foreground mt-2">Additional e-commerce project details coming soon...</p>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card bg-card rounded-xl shadow-lg overflow-hidden opacity-60" data-mock="true">
+                        <div class="w-full h-48 bg-muted flex items-center justify-center">
+                            <i class="fas fa-plus text-4xl text-muted-foreground"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-semibold text-muted-foreground">Project Slot 5</h3>
+                            <p class="text-sm text-muted-foreground mt-2">Additional e-commerce project details coming soon...</p>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card bg-card rounded-xl shadow-lg overflow-hidden opacity-60" data-mock="true">
+                        <div class="w-full h-48 bg-muted flex items-center justify-center">
+                            <i class="fas fa-plus text-4xl text-muted-foreground"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-semibold text-muted-foreground">Project Slot 6</h3>
+                            <p class="text-sm text-muted-foreground mt-2">Additional e-commerce project details coming soon...</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Continue pattern for slots 7-11 -->
+                    <div class="project-card bg-card rounded-xl shadow-lg overflow-hidden opacity-60" data-mock="true">
+                        <div class="w-full h-48 bg-muted flex items-center justify-center">
+                            <i class="fas fa-plus text-4xl text-muted-foreground"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-semibold text-muted-foreground">Project Slot 7</h3>
+                            <p class="text-sm text-muted-foreground mt-2">Additional e-commerce project details coming soon...</p>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card bg-card rounded-xl shadow-lg overflow-hidden opacity-60" data-mock="true">
+                        <div class="w-full h-48 bg-muted flex items-center justify-center">
+                            <i class="fas fa-plus text-4xl text-muted-foreground"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-semibold text-muted-foreground">Project Slot 8</h3>
+                            <p class="text-sm text-muted-foreground mt-2">Additional e-commerce project details coming soon...</p>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card bg-card rounded-xl shadow-lg overflow-hidden opacity-60" data-mock="true">
+                        <div class="w-full h-48 bg-muted flex items-center justify-center">
+                            <i class="fas fa-plus text-4xl text-muted-foreground"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-semibold text-muted-foreground">Project Slot 9</h3>
+                            <p class="text-sm text-muted-foreground mt-2">Additional e-commerce project details coming soon...</p>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card bg-card rounded-xl shadow-lg overflow-hidden opacity-60" data-mock="true">
+                        <div class="w-full h-48 bg-muted flex items-center justify-center">
+                            <i class="fas fa-plus text-4xl text-muted-foreground"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-semibold text-muted-foreground">Project Slot 10</h3>
+                            <p class="text-sm text-muted-foreground mt-2">Additional e-commerce project details coming soon...</p>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card bg-card rounded-xl shadow-lg overflow-hidden opacity-60" data-mock="true">
+                        <div class="w-full h-48 bg-muted flex items-center justify-center">
+                            <i class="fas fa-plus text-4xl text-muted-foreground"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-semibold text-muted-foreground">Project Slot 11</h3>
+                            <p class="text-sm text-muted-foreground mt-2">Additional e-commerce project details coming soon...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Informational Sites Projects -->
+            <div id="informational-projects" class="project-category hidden">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="project-card bg-card rounded-xl shadow-lg overflow-hidden" data-mock="true">
+                        <!-- Educational academy website -->
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=300" 
+                             alt="Educational academy classroom" class="w-full h-48 object-cover" />
+                        <div class="p-6">
+                            <div class="flex items-center justify-between mb-3">
+                                <h3 class="text-lg font-semibold">Educational Academy</h3>
+                                <span class="bg-primary/10 text-primary px-2 py-1 rounded-full text-xs font-medium">Education</span>
+                            </div>
+                            <div class="space-y-3 text-sm text-muted-foreground">
+                                <div>
+                                    <strong class="text-foreground">Problems:</strong> Low enrollment rates, poor search visibility
+                                </div>
+                                <div>
+                                    <strong class="text-foreground">Solutions:</strong> Content marketing strategy, local SEO optimization
+                                </div>
+                                <div>
+                                    <strong class="text-foreground">Results:</strong> 300% increase in course inquiries
+                                </div>
+                            </div>
+                            <button class="mt-4 text-primary hover:text-primary/80 font-medium text-sm">
+                                View Details <i class="fas fa-arrow-right ml-1"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Placeholder cards for remaining 3 projects -->
+                    <div class="project-card bg-card rounded-xl shadow-lg overflow-hidden opacity-60" data-mock="true">
+                        <div class="w-full h-48 bg-muted flex items-center justify-center">
+                            <i class="fas fa-plus text-4xl text-muted-foreground"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-semibold text-muted-foreground">Info Site Project 2</h3>
+                            <p class="text-sm text-muted-foreground mt-2">Informational website project details coming soon...</p>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card bg-card rounded-xl shadow-lg overflow-hidden opacity-60" data-mock="true">
+                        <div class="w-full h-48 bg-muted flex items-center justify-center">
+                            <i class="fas fa-plus text-4xl text-muted-foreground"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-semibold text-muted-foreground">Info Site Project 3</h3>
+                            <p class="text-sm text-muted-foreground mt-2">Informational website project details coming soon...</p>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card bg-card rounded-xl shadow-lg overflow-hidden opacity-60" data-mock="true">
+                        <div class="w-full h-48 bg-muted flex items-center justify-center">
+                            <i class="fas fa-plus text-4xl text-muted-foreground"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-semibold text-muted-foreground">Info Site Project 4</h3>
+                            <p class="text-sm text-muted-foreground mt-2">Informational website project details coming soon...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- YouTube SEO Projects -->
+            <div id="youtube-projects" class="project-category hidden">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="project-card bg-card rounded-xl shadow-lg overflow-hidden" data-mock="true">
+                        <!-- YouTube content creation setup -->
+                        <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=300" 
+                             alt="YouTube content creation studio" class="w-full h-48 object-cover" />
+                        <div class="p-6">
+                            <div class="flex items-center justify-between mb-3">
+                                <h3 class="text-lg font-semibold">Tech Review Channel</h3>
+                                <span class="bg-accent/10 text-accent px-2 py-1 rounded-full text-xs font-medium">Technology</span>
+                            </div>
+                            <div class="space-y-3 text-sm text-muted-foreground">
+                                <div>
+                                    <strong class="text-foreground">Problems:</strong> Low subscriber growth, poor video rankings
+                                </div>
+                                <div>
+                                    <strong class="text-foreground">Solutions:</strong> Keyword optimization, thumbnail A/B testing, engagement strategies
+                                </div>
+                                <div>
+                                    <strong class="text-foreground">Results:</strong> 400% subscriber growth, 250% view increase
+                                </div>
+                            </div>
+                            <button class="mt-4 text-primary hover:text-primary/80 font-medium text-sm">
+                                View Details <i class="fas fa-arrow-right ml-1"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Placeholder cards for remaining 2 projects -->
+                    <div class="project-card bg-card rounded-xl shadow-lg overflow-hidden opacity-60" data-mock="true">
+                        <div class="w-full h-48 bg-muted flex items-center justify-center">
+                            <i class="fab fa-youtube text-4xl text-muted-foreground"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-semibold text-muted-foreground">YouTube Project 2</h3>
+                            <p class="text-sm text-muted-foreground mt-2">YouTube SEO project details coming soon...</p>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card bg-card rounded-xl shadow-lg overflow-hidden opacity-60" data-mock="true">
+                        <div class="w-full h-48 bg-muted flex items-center justify-center">
+                            <i class="fab fa-youtube text-4xl text-muted-foreground"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-semibold text-muted-foreground">YouTube Project 3</h3>
+                            <p class="text-sm text-muted-foreground mt-2">YouTube SEO project details coming soon...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- SEO & Marketing Analysis Projects -->
+            <div id="analysis-projects" class="project-category hidden">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="project-card bg-card rounded-xl shadow-lg overflow-hidden" data-mock="true">
+                        <!-- Data analytics dashboard -->
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=300" 
+                             alt="Analytics dashboard with charts and graphs" class="w-full h-48 object-cover" />
+                        <div class="p-6">
+                            <div class="flex items-center justify-between mb-3">
+                                <h3 class="text-lg font-semibold">Multi-Site SEO Audit</h3>
+                                <span class="bg-secondary/10 text-secondary px-2 py-1 rounded-full text-xs font-medium">Analysis</span>
+                            </div>
+                            <div class="space-y-3 text-sm text-muted-foreground">
+                                <div>
+                                    <strong class="text-foreground">Problems:</strong> Multiple websites with declining performance
+                                </div>
+                                <div>
+                                    <strong class="text-foreground">Solutions:</strong> Comprehensive Python-based analysis, automated reporting
+                                </div>
+                                <div>
+                                    <strong class="text-foreground">Results:</strong> Identified 200+ optimization opportunities
+                                </div>
+                            </div>
+                            <button class="mt-4 text-primary hover:text-primary/80 font-medium text-sm">
+                                View Details <i class="fas fa-arrow-right ml-1"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Placeholder cards for remaining 3 projects -->
+                    <div class="project-card bg-card rounded-xl shadow-lg overflow-hidden opacity-60" data-mock="true">
+                        <div class="w-full h-48 bg-muted flex items-center justify-center">
+                            <i class="fas fa-chart-bar text-4xl text-muted-foreground"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-semibold text-muted-foreground">Analysis Project 2</h3>
+                            <p class="text-sm text-muted-foreground mt-2">SEO analysis project details coming soon...</p>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card bg-card rounded-xl shadow-lg overflow-hidden opacity-60" data-mock="true">
+                        <div class="w-full h-48 bg-muted flex items-center justify-center">
+                            <i class="fas fa-chart-bar text-4xl text-muted-foreground"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-semibold text-muted-foreground">Analysis Project 3</h3>
+                            <p class="text-sm text-muted-foreground mt-2">SEO analysis project details coming soon...</p>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card bg-card rounded-xl shadow-lg overflow-hidden opacity-60" data-mock="true">
+                        <div class="w-full h-48 bg-muted flex items-center justify-center">
+                            <i class="fas fa-chart-bar text-4xl text-muted-foreground"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-semibold text-muted-foreground">Analysis Project 4</h3>
+                            <p class="text-sm text-muted-foreground mt-2">SEO analysis project details coming soon...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-foreground mb-4">Key Achievements</h2>
+                <div class="w-24 h-1 bg-primary mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-card p-8 rounded-xl shadow-lg text-center">
+                    <div class="text-4xl font-bold text-primary mb-2">50+</div>
+                    <div class="text-lg font-semibold text-foreground mb-2">Websites Optimized</div>
+                    <p class="text-muted-foreground">Successfully increased organic traffic across multiple industries</p>
+                </div>
+                
+                <div class="bg-card p-8 rounded-xl shadow-lg text-center">
+                    <div class="text-4xl font-bold text-secondary mb-2">300%</div>
+                    <div class="text-lg font-semibold text-foreground mb-2">Average Traffic Growth</div>
+                    <p class="text-muted-foreground">Consistent organic growth across client projects</p>
+                </div>
+                
+                <div class="bg-card p-8 rounded-xl shadow-lg text-center">
+                    <div class="text-4xl font-bold text-accent mb-2">2+</div>
+                    <div class="text-lg font-semibold text-foreground mb-2">Years Experience</div>
+                    <p class="text-muted-foreground">Progressive growth in Saudi and Egyptian markets</p>
+                </div>
+                
+                <div class="bg-card p-8 rounded-xl shadow-lg text-center">
+                    <div class="text-4xl font-bold text-primary mb-2">100%</div>
+                    <div class="text-lg font-semibold text-foreground mb-2">Client Satisfaction</div>
+                    <p class="text-muted-foreground">Delivered measurable ROI through advanced SEO frameworks</p>
+                </div>
+                
+                <div class="bg-card p-8 rounded-xl shadow-lg text-center">
+                    <div class="text-4xl font-bold text-secondary mb-2">500%</div>
+                    <div class="text-lg font-semibold text-foreground mb-2">YouTube Growth</div>
+                    <p class="text-muted-foreground">Boosted views, engagement, and subscribers through specialized SEO</p>
+                </div>
+                
+                <div class="bg-card p-8 rounded-xl shadow-lg text-center">
+                    <div class="text-4xl font-bold text-accent mb-2">∞</div>
+                    <div class="text-lg font-semibold text-foreground mb-2">Automation Efficiency</div>
+                    <p class="text-muted-foreground">Improved efficiency with Python scripts and automation</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-primary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-primary-foreground mb-4">Let's Work Together</h2>
+            <p class="text-xl text-primary-foreground/90 mb-8 max-w-2xl mx-auto">
+                Ready to boost your organic traffic and dominate search results? Let's discuss your project.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-6 justify-center items-center mb-8">
+                <a href="mailto:Youseffwaleeed@gmail.com" class="flex items-center text-primary-foreground hover:text-primary-foreground/80 transition-colors">
+                    <i class="fas fa-envelope text-2xl mr-3"></i>
+                    <span class="text-lg">Youseffwaleeed@gmail.com</span>
+                </a>
+                <a href="tel:+201151060006" class="flex items-center text-primary-foreground hover:text-primary-foreground/80 transition-colors">
+                    <i class="fas fa-phone text-2xl mr-3"></i>
+                    <span class="text-lg">+20 115 1060 006</span>
+                </a>
+            </div>
+            
+            <div class="flex justify-center space-x-6">
+                <a href="#" class="bg-white/20 hover:bg-white/30 p-3 rounded-full transition-colors">
+                    <i class="fab fa-linkedin text-2xl text-primary-foreground"></i>
+                </a>
+                <a href="#" class="bg-white/20 hover:bg-white/30 p-3 rounded-full transition-colors">
+                    <i class="fab fa-twitter text-2xl text-primary-foreground"></i>
+                </a>
+                <a href="#" class="bg-white/20 hover:bg-white/30 p-3 rounded-full transition-colors">
+                    <i class="fab fa-github text-2xl text-primary-foreground"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-foreground text-background py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2024 Youssef Waleed. All rights reserved.</p>
+            <p class="text-sm mt-2 opacity-70">SEO Specialist & Digital Marketing Expert</p>
+        </div>
+    </footer>
+
+    <script>
+        // Read More Functionality
+        function toggleAbout() {
+            const shortContent = document.getElementById('about-short');
+            const fullContent = document.getElementById('about-full');
+            const toggleButton = document.getElementById('about-toggle');
+            
+            if (fullContent.classList.contains('hidden')) {
+                shortContent.classList.add('hidden');
+                fullContent.classList.remove('hidden');
+                toggleButton.innerHTML = 'Read Less <i class="fas fa-chevron-up ml-1"></i>';
+            } else {
+                shortContent.classList.remove('hidden');
+                fullContent.classList.add('hidden');
+                toggleButton.innerHTML = 'Read More <i class="fas fa-chevron-down ml-1"></i>';
+            }
+        }
+        
+        // Project Category Switching
+        function showProjectCategory(category) {
+            // Hide all project categories
+            const categories = document.querySelectorAll('.project-category');
+            categories.forEach(cat => cat.classList.add('hidden'));
+            
+            // Show selected category
+            document.getElementById(category + '-projects').classList.remove('hidden');
+            
+            // Update tab styles
+            const tabs = document.querySelectorAll('.project-tab');
+            tabs.forEach(tab => {
+                tab.classList.remove('active', 'bg-primary', 'text-primary-foreground');
+                tab.classList.add('bg-card', 'text-foreground');
+            });
+            
+            // Activate clicked tab
+            event.target.classList.add('active', 'bg-primary', 'text-primary-foreground');
+            event.target.classList.remove('bg-card', 'text-foreground');
+        }
+        
+        // Smooth scrolling for navigation links
+        document.addEventListener('DOMContentLoaded', function() {
+            const links = document.querySelectorAll('a[href^="#"]');
+            links.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+            
+            // Animate elements on scroll
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+            
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+            
+            // Observe all project cards and sections
+            document.querySelectorAll('.project-card, section').forEach(el => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(20px)';
+                el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(el);
+            });
+        });
+        
+        // TODO: Implement project detail modals
+        // TODO: Add form submission functionality for contact
+        // TODO: Implement project filtering and search
+        // TODO: Add project image galleries
+        // TODO: Integrate with analytics for tracking
+    </script>
+</body>
+</html>

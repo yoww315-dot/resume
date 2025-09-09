@@ -1,0 +1,1251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Youssef Waleed - SEO Specialist Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    borderRadius: {
+                        lg: "var(--radius)",
+                        md: "calc(var(--radius) - 2px)",
+                        sm: "calc(var(--radius) - 4px)",
+                    },
+                    colors: {
+                        background: "var(--background)",
+                        foreground: "var(--foreground)",
+                        card: {
+                            DEFAULT: "var(--card)",
+                            foreground: "var(--card-foreground)",
+                        },
+                        primary: {
+                            DEFAULT: "var(--primary)",
+                            foreground: "var(--primary-foreground)",
+                        },
+                        secondary: {
+                            DEFAULT: "var(--secondary)",
+                            foreground: "var(--secondary-foreground)",
+                        },
+                        muted: {
+                            DEFAULT: "var(--muted)",
+                            foreground: "var(--muted-foreground)",
+                        },
+                        accent: {
+                            DEFAULT: "var(--accent)",
+                            foreground: "var(--accent-foreground)",
+                        },
+                        border: "var(--border)",
+                        input: "var(--input)",
+                        ring: "var(--ring)",
+                    },
+                    fontFamily: {
+                        sans: ["var(--font-sans)"],
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'glow': 'glow 2s ease-in-out infinite alternate',
+                        'slideIn': 'slideIn 0.8s ease-out',
+                    }
+                },
+            },
+        };
+    </script>
+    <style>
+        :root {
+            --background: hsl(260, 30%, 8%);
+            --foreground: hsl(300, 20%, 95%);
+            --card: hsl(260, 25%, 12%);
+            --card-foreground: hsl(300, 10%, 90%);
+            --primary: hsl(280, 70%, 60%);
+            --primary-foreground: hsl(0, 0%, 100%);
+            --secondary: hsl(190, 70%, 55%);
+            --secondary-foreground: hsl(260, 30%, 8%);
+            --muted: hsl(260, 20%, 18%);
+            --muted-foreground: hsl(300, 10%, 70%);
+            --accent: hsl(320, 60%, 65%);
+            --accent-foreground: hsl(0, 0%, 100%);
+            --border: hsl(260, 15%, 25%);
+            --input: hsl(260, 20%, 18%);
+            --ring: hsl(280, 70%, 60%);
+            --radius: 1rem;
+            --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        @keyframes glow {
+            from { box-shadow: 0 0 20px hsl(280, 70%, 60%), 0 0 30px hsl(280, 70%, 60%), 0 0 40px hsl(280, 70%, 60%); }
+            to { box-shadow: 0 0 30px hsl(320, 60%, 65%), 0 0 40px hsl(320, 60%, 65%), 0 0 50px hsl(320, 60%, 65%); }
+        }
+
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .gradient-bg {
+            background: linear-gradient(135deg, var(--background) 0%, hsl(260, 40%, 15%) 50%, hsl(280, 30%, 12%) 100%);
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, hsl(280, 70%, 60%) 0%, hsl(320, 60%, 65%) 50%, hsl(190, 70%, 55%) 100%);
+        }
+
+        .card-gradient {
+            background: linear-gradient(135deg, var(--card) 0%, hsl(260, 30%, 15%) 100%);
+        }
+
+        .text-gradient {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .scroll-smooth {
+            scroll-behavior: smooth;
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="gradient-bg text-foreground overflow-x-hidden scroll-smooth">
+
+    <!-- @COMPONENT: Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-lg border-b border-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="text-xl font-bold text-gradient">Youssef Waleed</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="hover:text-primary transition-colors">About</a>
+                    <a href="#projects" class="hover:text-primary transition-colors">Projects</a>
+                    <a href="#experience" class="hover:text-primary transition-colors">Experience</a>
+                    <a href="#skills" class="hover:text-primary transition-colors">Skills</a>
+                    <a href="#contact" class="hover:text-primary transition-colors">Contact</a>
+                </div>
+                <button class="md:hidden">
+                    <i class="fas fa-bars text-primary"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+    <!-- @END_COMPONENT: Navigation -->
+
+    <!-- @COMPONENT: Hero Section -->
+    <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
+        <div class="absolute inset-0 hero-gradient opacity-10"></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-background/50"></div>
+        
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="animate-slideIn">
+                <!-- Professional Profile Image -->
+                <div class="mb-8 flex justify-center">
+                    <div class="relative">
+                        <div class="absolute -inset-4 rounded-full hero-gradient opacity-75 animate-glow"></div>
+                        <a href="https://www.linkedin.com/in/yousef-waleed-974b31300" target="_blank" class="relative block">
+                            <!-- Professional photo of Youssef Waleed at sunset beach in casual attire -->
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=400" 
+                                 alt="Youssef Waleed - SEO Specialist" 
+                                 class="w-32 h-32 md:w-40 md:h-40 rounded-full object-cover border-4 border-primary/50 hover:scale-105 transition-transform duration-300">
+                        </a>
+                    </div>
+                </div>
+
+                <h1 class="text-4xl md:text-6xl lg:text-7xl font-black mb-6 animate-float">
+                    <span class="text-gradient">Youssef Waleed</span>
+                </h1>
+                
+                <div class="text-xl md:text-2xl font-medium text-muted-foreground mb-4">
+                    SEO Specialist | YouTube SEO | SEO Analyst
+                </div>
+                
+                <div class="flex items-center justify-center text-lg text-muted-foreground mb-8">
+                    <i class="fas fa-map-marker-alt text-accent mr-2"></i>
+                    Mansoura, Egypt
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <a href="https://www.linkedin.com/in/yousef-waleed-974b31300" target="_blank" 
+                       class="flex items-center gap-3 bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-4 rounded-full font-semibold transition-all duration-300 hover:scale-105 hover:shadow-2xl">
+                        <i class="fab fa-linkedin text-xl"></i>
+                        LinkedIn Profile
+                    </a>
+                    
+                    <a href="#contact" 
+                       class="flex items-center gap-3 border-2 border-accent text-accent hover:bg-accent hover:text-accent-foreground px-8 py-4 rounded-full font-semibold transition-all duration-300 hover:scale-105">
+                        <i class="fas fa-envelope"></i>
+                        Get in Touch
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <a href="#about" class="text-primary">
+                <i class="fas fa-chevron-down text-2xl"></i>
+            </a>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Hero Section -->
+
+    <!-- @COMPONENT: About Section -->
+    <section id="about" class="py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-black mb-6 text-gradient">About Me</h2>
+                <div class="w-24 h-1 bg-primary mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <div class="card-gradient p-8 rounded-3xl border border-border">
+                        <p class="text-lg leading-relaxed text-muted-foreground">
+                            SEO Specialist with over <span class="text-primary font-semibold">2 years</span> of progressive experience in the Saudi and Egyptian markets, delivering high-impact SEO strategies for websites and YouTube channels.
+                        </p>
+                        
+                        <div id="about-more" class="hidden mt-6 space-y-4">
+                            <p class="text-lg leading-relaxed text-muted-foreground">
+                                Experienced in both freelance and agency environments, with a proven track record of driving organic growth across multiple niches. Beyond SEO, I have been a theatre actor and director for over 8 years, performing and directing in university theatre.
+                            </p>
+                            
+                            <p class="text-lg leading-relaxed text-muted-foreground">
+                                This experience sharpened my communication, presentation, and leadership skills, which I apply daily in client meetings, teamwork, and time management. Excelling academically in a challenging Biomedical Engineering program further reflects my strong organizational and multitasking abilities.
+                            </p>
+                            
+                            <p class="text-lg leading-relaxed text-muted-foreground">
+                                Currently, I am also learning Google Ads to become a well-rounded SEM specialist.
+                            </p>
+                        </div>
+                        
+                        <button onclick="toggleAbout()" id="about-toggle" class="mt-6 text-primary hover:text-accent font-semibold transition-colors">
+                            Read More <i class="fas fa-chevron-down ml-2"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="card-gradient p-6 rounded-3xl border border-border">
+                        <h3 class="text-xl font-bold text-primary mb-4">
+                            <i class="fas fa-graduation-cap mr-3"></i>Education
+                        </h3>
+                        <p class="text-muted-foreground">
+                            <span class="font-semibold">Biomedical Engineering</span><br>
+                            Mansoura University, Final Year (Level 4)
+                        </p>
+                    </div>
+
+                    <div class="card-gradient p-6 rounded-3xl border border-border">
+                        <h3 class="text-xl font-bold text-accent mb-4">
+                            <i class="fas fa-globe mr-3"></i>Languages
+                        </h3>
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center">
+                                <span class="text-muted-foreground">Arabic</span>
+                                <span class="text-primary font-semibold">Native</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-muted-foreground">English</span>
+                                <span class="text-accent font-semibold">Fluent (B1)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: About Section -->
+
+    <!-- @COMPONENT: Projects Section -->
+    <section id="projects" class="py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-black mb-6 text-gradient">Projects Portfolio</h2>
+                <div class="w-24 h-1 bg-primary mx-auto rounded-full"></div>
+            </div>
+
+            <!-- Project Categories -->
+            <div class="space-y-16">
+                
+                <!-- E-commerce Projects -->
+                <div class="project-category">
+                    <h3 class="text-3xl font-bold text-center mb-8 text-primary">
+                        <i class="fas fa-shopping-cart mr-3"></i>E-commerce Projects
+                        <span class="text-lg text-muted-foreground font-normal">(11 Projects)</span>
+                    </h3>
+                    
+                    <div class="overflow-x-auto">
+                        <div class="flex gap-6 pb-4" style="width: max-content;">
+                            <!-- @MAP: ecommerceProjects.map(project => ( -->
+                            <div class="project-card card-gradient rounded-3xl border border-border p-6 w-80 flex-shrink-0">
+                                <div class="aspect-video bg-muted rounded-2xl mb-4 overflow-hidden">
+                                    <!-- High-quality e-commerce website showcasing perfume bottles -->
+                                    <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" alt="Perfume E-commerce Site" class="w-full h-full object-cover">
+                                </div>
+                                <div class="space-y-4">
+                                    <div class="flex items-center gap-2">
+                                        <i class="fas fa-tag text-accent"></i>
+                                        <span class="text-sm font-semibold text-accent">Perfumes & Fragrances</span>
+                                    </div>
+                                    <h4 class="text-lg font-bold text-foreground">Luxury Perfume Store</h4>
+                                    <div class="space-y-3">
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-primary">Challenges:</h5>
+                                            <p class="text-sm text-muted-foreground">Low organic visibility, poor product page optimization</p>
+                                        </div>
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-secondary">Solution:</h5>
+                                            <p class="text-sm text-muted-foreground">Technical SEO audit, structured data, content optimization</p>
+                                        </div>
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-accent">Results:</h5>
+                                            <p class="text-sm text-muted-foreground">300% increase in organic traffic, 150% boost in sales</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="project-card card-gradient rounded-3xl border border-border p-6 w-80 flex-shrink-0">
+                                <div class="aspect-video bg-muted rounded-2xl mb-4 overflow-hidden">
+                                    <!-- Modern clothing e-commerce website with fashion models -->
+                                    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" alt="Fashion E-commerce Site" class="w-full h-full object-cover">
+                                </div>
+                                <div class="space-y-4">
+                                    <div class="flex items-center gap-2">
+                                        <i class="fas fa-tshirt text-accent"></i>
+                                        <span class="text-sm font-semibold text-accent">Fashion & Clothing</span>
+                                    </div>
+                                    <h4 class="text-lg font-bold text-foreground">Fashion Boutique</h4>
+                                    <div class="space-y-3">
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-primary">Challenges:</h5>
+                                            <p class="text-sm text-muted-foreground">High bounce rate, poor mobile experience</p>
+                                        </div>
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-secondary">Solution:</h5>
+                                            <p class="text-sm text-muted-foreground">Mobile optimization, Core Web Vitals improvement</p>
+                                        </div>
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-accent">Results:</h5>
+                                            <p class="text-sm text-muted-foreground">250% mobile traffic increase, 40% bounce rate reduction</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="project-card card-gradient rounded-3xl border border-border p-6 w-80 flex-shrink-0">
+                                <div class="aspect-video bg-muted rounded-2xl mb-4 overflow-hidden">
+                                    <!-- Toy store website with colorful children's toys -->
+                                    <img src="https://pixabay.com/get/ga5d2d240dbcd3a75707eb94fe947c409fcc8bf9026459ed750b4c52ac2466a806ab9758b58a84ca283f140ab85903a72850179cd47ad2cd3e56464e9fecad882_1280.jpg" alt="Toys E-commerce Site" class="w-full h-full object-cover">
+                                </div>
+                                <div class="space-y-4">
+                                    <div class="flex items-center gap-2">
+                                        <i class="fas fa-gamepad text-accent"></i>
+                                        <span class="text-sm font-semibold text-accent">Toys & Games</span>
+                                    </div>
+                                    <h4 class="text-lg font-bold text-foreground">Children's Toy Store</h4>
+                                    <div class="space-y-3">
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-primary">Challenges:</h5>
+                                            <p class="text-sm text-muted-foreground">Seasonal traffic fluctuations, competitive keywords</p>
+                                        </div>
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-secondary">Solution:</h5>
+                                            <p class="text-sm text-muted-foreground">Long-tail keywords, seasonal content strategy</p>
+                                        </div>
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-accent">Results:</h5>
+                                            <p class="text-sm text-muted-foreground">200% holiday season traffic, year-round stability</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- @END_MAP )) -->
+                            
+                            <!-- Additional E-commerce project placeholders -->
+                            <div class="project-card card-gradient rounded-3xl border border-border p-6 w-80 flex-shrink-0">
+                                <div class="aspect-video bg-muted rounded-2xl mb-4 flex items-center justify-center">
+                                    <div class="text-center">
+                                        <i class="fas fa-plus text-4xl text-primary mb-2"></i>
+                                        <p class="text-muted-foreground">8 More Projects</p>
+                                    </div>
+                                </div>
+                                <div class="space-y-2">
+                                    <p class="text-sm text-muted-foreground">• Fabrics & Textiles Store</p>
+                                    <p class="text-sm text-muted-foreground">• Tissues & Paper Products</p>
+                                    <p class="text-sm text-muted-foreground">• Home Decor Shop</p>
+                                    <p class="text-sm text-muted-foreground">• Electronics Store</p>
+                                    <p class="text-sm text-muted-foreground">• Beauty Products</p>
+                                    <p class="text-sm text-muted-foreground">• Sports Equipment</p>
+                                    <p class="text-sm text-muted-foreground">• Jewelry Store</p>
+                                    <p class="text-sm text-muted-foreground">• Books & Stationery</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Informational Sites Projects -->
+                <div class="project-category">
+                    <h3 class="text-3xl font-bold text-center mb-8 text-secondary">
+                        <i class="fas fa-info-circle mr-3"></i>Informational Sites
+                        <span class="text-lg text-muted-foreground font-normal">(4 Projects)</span>
+                    </h3>
+                    
+                    <div class="overflow-x-auto">
+                        <div class="flex gap-6 pb-4" style="width: max-content;">
+                            <div class="project-card card-gradient rounded-3xl border border-border p-6 w-80 flex-shrink-0">
+                                <div class="aspect-video bg-muted rounded-2xl mb-4 overflow-hidden">
+                                    <!-- Modern educational academy website with students -->
+                                    <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" alt="Educational Academy Site" class="w-full h-full object-cover">
+                                </div>
+                                <div class="space-y-4">
+                                    <div class="flex items-center gap-2">
+                                        <i class="fas fa-graduation-cap text-secondary"></i>
+                                        <span class="text-sm font-semibold text-secondary">Education & Academy</span>
+                                    </div>
+                                    <h4 class="text-lg font-bold text-foreground">Learning Academy</h4>
+                                    <div class="space-y-3">
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-primary">Challenges:</h5>
+                                            <p class="text-sm text-muted-foreground">Low enrollment leads, poor content discoverability</p>
+                                        </div>
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-secondary">Solution:</h5>
+                                            <p class="text-sm text-muted-foreground">Educational content SEO, local search optimization</p>
+                                        </div>
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-accent">Results:</h5>
+                                            <p class="text-sm text-muted-foreground">400% increase in course inquiries, top 3 rankings</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="project-card card-gradient rounded-3xl border border-border p-6 w-80 flex-shrink-0">
+                                <div class="aspect-video bg-muted rounded-2xl mb-4 overflow-hidden">
+                                    <!-- Professional service website for business consulting -->
+                                    <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" alt="Business Service Site" class="w-full h-full object-cover">
+                                </div>
+                                <div class="space-y-4">
+                                    <div class="flex items-center gap-2">
+                                        <i class="fas fa-briefcase text-secondary"></i>
+                                        <span class="text-sm font-semibold text-secondary">Business Services</span>
+                                    </div>
+                                    <h4 class="text-lg font-bold text-foreground">Consulting Firm</h4>
+                                    <div class="space-y-3">
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-primary">Challenges:</h5>
+                                            <p class="text-sm text-muted-foreground">B2B lead generation, authority building</p>
+                                        </div>
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-secondary">Solution:</h5>
+                                            <p class="text-sm text-muted-foreground">Thought leadership content, industry keywords</p>
+                                        </div>
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-accent">Results:</h5>
+                                            <p class="text-sm text-muted-foreground">300% qualified lead increase, industry recognition</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="project-card card-gradient rounded-3xl border border-border p-6 w-80 flex-shrink-0">
+                                <div class="aspect-video bg-muted rounded-2xl mb-4 overflow-hidden">
+                                    <!-- Healthcare service website with medical professionals -->
+                                    <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" alt="Healthcare Service Site" class="w-full h-full object-cover">
+                                </div>
+                                <div class="space-y-4">
+                                    <div class="flex items-center gap-2">
+                                        <i class="fas fa-user-md text-secondary"></i>
+                                        <span class="text-sm font-semibold text-secondary">Healthcare Services</span>
+                                    </div>
+                                    <h4 class="text-lg font-bold text-foreground">Medical Clinic</h4>
+                                    <div class="space-y-3">
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-primary">Challenges:</h5>
+                                            <p class="text-sm text-muted-foreground">Local competition, trust building</p>
+                                        </div>
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-secondary">Solution:</h5>
+                                            <p class="text-sm text-muted-foreground">Local SEO, patient testimonials, medical content</p>
+                                        </div>
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-accent">Results:</h5>
+                                            <p class="text-sm text-muted-foreground">500% appointment bookings, #1 local ranking</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="project-card card-gradient rounded-3xl border border-border p-6 w-80 flex-shrink-0">
+                                <div class="aspect-video bg-muted rounded-2xl mb-4 overflow-hidden">
+                                    <!-- Technology service website with innovative solutions -->
+                                    <img src="https://pixabay.com/get/g2d402a4ef6ee4fed68c44bd3b07b132a6369b4907ec3eabaa4a608ef2dd19ca57bd2f43048e51892c99c9569d4d95c236a7651b1df27dedd5806ef23fef17019_1280.jpg" alt="Tech Service Site" class="w-full h-full object-cover">
+                                </div>
+                                <div class="space-y-4">
+                                    <div class="flex items-center gap-2">
+                                        <i class="fas fa-laptop-code text-secondary"></i>
+                                        <span class="text-sm font-semibold text-secondary">Tech Services</span>
+                                    </div>
+                                    <h4 class="text-lg font-bold text-foreground">IT Solutions</h4>
+                                    <div class="space-y-3">
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-primary">Challenges:</h5>
+                                            <p class="text-sm text-muted-foreground">Technical audience targeting, complex services</p>
+                                        </div>
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-secondary">Solution:</h5>
+                                            <p class="text-sm text-muted-foreground">Technical content marketing, case studies</p>
+                                        </div>
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-accent">Results:</h5>
+                                            <p class="text-sm text-muted-foreground">350% technical leads, industry partnerships</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- YouTube SEO Projects -->
+                <div class="project-category">
+                    <h3 class="text-3xl font-bold text-center mb-8 text-accent">
+                        <i class="fab fa-youtube mr-3"></i>YouTube SEO Projects
+                        <span class="text-lg text-muted-foreground font-normal">(3 Projects)</span>
+                    </h3>
+                    
+                    <div class="overflow-x-auto">
+                        <div class="flex gap-6 pb-4 justify-center" style="width: max-content;">
+                            <div class="project-card card-gradient rounded-3xl border border-border p-6 w-80 flex-shrink-0">
+                                <div class="aspect-video bg-muted rounded-2xl mb-4 overflow-hidden">
+                                    <!-- YouTube channel featuring educational content -->
+                                    <img src="https://images.unsplash.com/photo-1611162618071-b39a2ec055fb?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" alt="Educational YouTube Channel" class="w-full h-full object-cover">
+                                </div>
+                                <div class="space-y-4">
+                                    <div class="flex items-center gap-2">
+                                        <i class="fab fa-youtube text-accent"></i>
+                                        <span class="text-sm font-semibold text-accent">Educational Content</span>
+                                    </div>
+                                    <h4 class="text-lg font-bold text-foreground">Learning Academy Channel</h4>
+                                    <div class="space-y-3">
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-primary">Challenges:</h5>
+                                            <p class="text-sm text-muted-foreground">Low subscriber count, poor video discoverability</p>
+                                        </div>
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-secondary">Solution:</h5>
+                                            <p class="text-sm text-muted-foreground">Keyword-optimized titles, engaging thumbnails, playlists</p>
+                                        </div>
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-accent">Results:</h5>
+                                            <p class="text-sm text-muted-foreground">1M+ views, 50K subscribers, viral content</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="project-card card-gradient rounded-3xl border border-border p-6 w-80 flex-shrink-0">
+                                <div class="aspect-video bg-muted rounded-2xl mb-4 overflow-hidden">
+                                    <!-- Tech review YouTube channel with gadgets -->
+                                    <img src="https://images.unsplash.com/photo-1560472355-536de3962603?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" alt="Tech Review YouTube Channel" class="w-full h-full object-cover">
+                                </div>
+                                <div class="space-y-4">
+                                    <div class="flex items-center gap-2">
+                                        <i class="fab fa-youtube text-accent"></i>
+                                        <span class="text-sm font-semibold text-accent">Tech Reviews</span>
+                                    </div>
+                                    <h4 class="text-lg font-bold text-foreground">Gadget Review Channel</h4>
+                                    <div class="space-y-3">
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-primary">Challenges:</h5>
+                                            <p class="text-sm text-muted-foreground">Competitive niche, monetization issues</p>
+                                        </div>
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-secondary">Solution:</h5>
+                                            <p class="text-sm text-muted-foreground">Trending tech keywords, engagement strategies</p>
+                                        </div>
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-accent">Results:</h5>
+                                            <p class="text-sm text-muted-foreground">800K views/month, successful monetization</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="project-card card-gradient rounded-3xl border border-border p-6 w-80 flex-shrink-0">
+                                <div class="aspect-video bg-muted rounded-2xl mb-4 overflow-hidden">
+                                    <!-- Lifestyle YouTube channel with diverse content -->
+                                    <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" alt="Lifestyle YouTube Channel" class="w-full h-full object-cover">
+                                </div>
+                                <div class="space-y-4">
+                                    <div class="flex items-center gap-2">
+                                        <i class="fab fa-youtube text-accent"></i>
+                                        <span class="text-sm font-semibold text-accent">Lifestyle & Vlogs</span>
+                                    </div>
+                                    <h4 class="text-lg font-bold text-foreground">Lifestyle Vlogger</h4>
+                                    <div class="space-y-3">
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-primary">Challenges:</h5>
+                                            <p class="text-sm text-muted-foreground">Inconsistent views, audience retention</p>
+                                        </div>
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-secondary">Solution:</h5>
+                                            <p class="text-sm text-muted-foreground">Content calendar, trending topics, community building</p>
+                                        </div>
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-accent">Results:</h5>
+                                            <p class="text-sm text-muted-foreground">600K consistent views, engaged community</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SEO & Marketing Analysis Projects -->
+                <div class="project-category">
+                    <h3 class="text-3xl font-bold text-center mb-8" style="color: hsl(45, 70%, 60%);">
+                        <i class="fas fa-chart-line mr-3"></i>SEO & Marketing Analysis
+                        <span class="text-lg text-muted-foreground font-normal">(4 Projects)</span>
+                    </h3>
+                    
+                    <div class="overflow-x-auto">
+                        <div class="flex gap-6 pb-4" style="width: max-content;">
+                            <div class="project-card card-gradient rounded-3xl border border-border p-6 w-80 flex-shrink-0">
+                                <div class="aspect-video bg-muted rounded-2xl mb-4 overflow-hidden">
+                                    <!-- Analytics dashboard with SEO performance charts -->
+                                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" alt="SEO Analytics Dashboard" class="w-full h-full object-cover">
+                                </div>
+                                <div class="space-y-4">
+                                    <div class="flex items-center gap-2">
+                                        <i class="fas fa-analytics" style="color: hsl(45, 70%, 60%);"></i>
+                                        <span class="text-sm font-semibold" style="color: hsl(45, 70%, 60%);">Comprehensive SEO Audit</span>
+                                    </div>
+                                    <h4 class="text-lg font-bold text-foreground">Multi-Site Analysis</h4>
+                                    <div class="space-y-3">
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-primary">Challenges:</h5>
+                                            <p class="text-sm text-muted-foreground">Multiple site performance issues, technical debt</p>
+                                        </div>
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-secondary">Solution:</h5>
+                                            <p class="text-sm text-muted-foreground">Python automation, comprehensive auditing framework</p>
+                                        </div>
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-accent">Results:</h5>
+                                            <p class="text-sm text-muted-foreground">50+ sites optimized, automated reporting system</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="project-card card-gradient rounded-3xl border border-border p-6 w-80 flex-shrink-0">
+                                <div class="aspect-video bg-muted rounded-2xl mb-4 overflow-hidden">
+                                    <!-- Competitive analysis with market research data -->
+                                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" alt="Competitive Analysis" class="w-full h-full object-cover">
+                                </div>
+                                <div class="space-y-4">
+                                    <div class="flex items-center gap-2">
+                                        <i class="fas fa-search" style="color: hsl(45, 70%, 60%);"></i>
+                                        <span class="text-sm font-semibold" style="color: hsl(45, 70%, 60%);">Competitive Analysis</span>
+                                    </div>
+                                    <h4 class="text-lg font-bold text-foreground">Market Research</h4>
+                                    <div class="space-y-3">
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-primary">Challenges:</h5>
+                                            <p class="text-sm text-muted-foreground">Understanding competitor strategies, market gaps</p>
+                                        </div>
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-secondary">Solution:</h5>
+                                            <p class="text-sm text-muted-foreground">Advanced SERP analysis, keyword gap identification</p>
+                                        </div>
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-accent">Results:</h5>
+                                            <p class="text-sm text-muted-foreground">Strategic advantage, untapped opportunities identified</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="project-card card-gradient rounded-3xl border border-border p-6 w-80 flex-shrink-0">
+                                <div class="aspect-video bg-muted rounded-2xl mb-4 overflow-hidden">
+                                    <!-- Performance monitoring dashboard -->
+                                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" alt="Performance Monitoring" class="w-full h-full object-cover">
+                                </div>
+                                <div class="space-y-4">
+                                    <div class="flex items-center gap-2">
+                                        <i class="fas fa-tachometer-alt" style="color: hsl(45, 70%, 60%);"></i>
+                                        <span class="text-sm font-semibold" style="color: hsl(45, 70%, 60%);">Performance Monitoring</span>
+                                    </div>
+                                    <h4 class="text-lg font-bold text-foreground">Real-time Tracking</h4>
+                                    <div class="space-y-3">
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-primary">Challenges:</h5>
+                                            <p class="text-sm text-muted-foreground">Manual reporting, delayed insights</p>
+                                        </div>
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-secondary">Solution:</h5>
+                                            <p class="text-sm text-muted-foreground">Automated GA4 dashboards, Data Studio integration</p>
+                                        </div>
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-accent">Results:</h5>
+                                            <p class="text-sm text-muted-foreground">Real-time insights, proactive optimization</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="project-card card-gradient rounded-3xl border border-border p-6 w-80 flex-shrink-0">
+                                <div class="aspect-video bg-muted rounded-2xl mb-4 overflow-hidden">
+                                    <!-- ROI analysis with financial charts -->
+                                    <img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" alt="ROI Analysis" class="w-full h-full object-cover">
+                                </div>
+                                <div class="space-y-4">
+                                    <div class="flex items-center gap-2">
+                                        <i class="fas fa-chart-pie" style="color: hsl(45, 70%, 60%);"></i>
+                                        <span class="text-sm font-semibold" style="color: hsl(45, 70%, 60%);">ROI Analysis</span>
+                                    </div>
+                                    <h4 class="text-lg font-bold text-foreground">Investment Returns</h4>
+                                    <div class="space-y-3">
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-primary">Challenges:</h5>
+                                            <p class="text-sm text-muted-foreground">Proving SEO value, attribution modeling</p>
+                                        </div>
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-secondary">Solution:</h5>
+                                            <p class="text-sm text-muted-foreground">Advanced attribution models, conversion tracking</p>
+                                        </div>
+                                        <div>
+                                            <h5 class="text-sm font-semibold text-accent">Results:</h5>
+                                            <p class="text-sm text-muted-foreground">Clear ROI demonstration, increased budgets</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Projects Section -->
+
+    <!-- @COMPONENT: Skills Section -->
+    <section id="skills" class="py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-black mb-6 text-gradient">Skills & Expertise</h2>
+                <div class="w-24 h-1 bg-primary mx-auto rounded-full"></div>
+            </div>
+
+            <div class="overflow-x-auto">
+                <div class="flex gap-6 pb-4" style="width: max-content;">
+                    <div class="skill-card card-gradient rounded-3xl border border-border p-8 w-80 flex-shrink-0">
+                        <div class="text-center space-y-4">
+                            <div class="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center mx-auto">
+                                <i class="fas fa-cogs text-2xl text-primary"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-primary">Technical SEO</h3>
+                            <div class="space-y-2 text-sm text-muted-foreground">
+                                <p>• Website audits & optimization</p>
+                                <p>• Schema markup implementation</p>
+                                <p>• Core Web Vitals optimization</p>
+                                <p>• XML sitemaps & crawl budget</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card card-gradient rounded-3xl border border-border p-8 w-80 flex-shrink-0">
+                        <div class="text-center space-y-4">
+                            <div class="w-16 h-16 bg-secondary/20 rounded-full flex items-center justify-center mx-auto">
+                                <i class="fas fa-edit text-2xl text-secondary"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-secondary">Content Optimization</h3>
+                            <div class="space-y-2 text-sm text-muted-foreground">
+                                <p>• E-E-A-T principles</p>
+                                <p>• Featured snippets optimization</p>
+                                <p>• SEO-friendly writing</p>
+                                <p>• Internal linking strategies</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card card-gradient rounded-3xl border border-border p-8 w-80 flex-shrink-0">
+                        <div class="text-center space-y-4">
+                            <div class="w-16 h-16 bg-accent/20 rounded-full flex items-center justify-center mx-auto">
+                                <i class="fas fa-search text-2xl text-accent"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-accent">Keyword Research</h3>
+                            <div class="space-y-2 text-sm text-muted-foreground">
+                                <p>• SEMrush & Ahrefs mastery</p>
+                                <p>• Google Keyword Planner</p>
+                                <p>• Ubersuggest analysis</p>
+                                <p>• Competitive keyword gaps</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card card-gradient rounded-3xl border border-border p-8 w-80 flex-shrink-0">
+                        <div class="text-center space-y-4">
+                            <div class="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center mx-auto">
+                                <i class="fab fa-youtube text-2xl text-primary"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-primary">YouTube SEO</h3>
+                            <div class="space-y-2 text-sm text-muted-foreground">
+                                <p>• Video metadata optimization</p>
+                                <p>• YouTube Analytics mastery</p>
+                                <p>• Engagement strategies</p>
+                                <p>• Playlist optimization</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card card-gradient rounded-3xl border border-border p-8 w-80 flex-shrink-0">
+                        <div class="text-center space-y-4">
+                            <div class="w-16 h-16 bg-secondary/20 rounded-full flex items-center justify-center mx-auto">
+                                <i class="fas fa-chart-bar text-2xl text-secondary"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-secondary">Analytics & Reporting</h3>
+                            <div class="space-y-2 text-sm text-muted-foreground">
+                                <p>• GA4 & Data Studio</p>
+                                <p>• A/B testing strategies</p>
+                                <p>• Heatmap analysis</p>
+                                <p>• Performance monitoring</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-card card-gradient rounded-3xl border border-border p-8 w-80 flex-shrink-0">
+                        <div class="text-center space-y-4">
+                            <div class="w-16 h-16 bg-accent/20 rounded-full flex items-center justify-center mx-auto">
+                                <i class="fab fa-python text-2xl text-accent"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-accent">SEO Automation</h3>
+                            <div class="space-y-2 text-sm text-muted-foreground">
+                                <p>• Python scripting</p>
+                                <p>• SERP scraping & analysis</p>
+                                <p>• API integrations</p>
+                                <p>• Bulk data collection</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Skills Section -->
+
+    <!-- @COMPONENT: Experience Section -->
+    <section id="experience" class="py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-black mb-6 text-gradient">Professional Experience</h2>
+                <div class="w-24 h-1 bg-primary mx-auto rounded-full"></div>
+            </div>
+
+            <div class="space-y-8">
+                <div id="experience-preview">
+                    <!-- Current Position -->
+                    <div class="experience-item card-gradient rounded-3xl border border-border p-8 transform hover:scale-[1.02] transition-transform duration-300">
+                        <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-6">
+                            <div>
+                                <h3 class="text-2xl font-bold text-primary mb-2">Senior SEO Specialist & Technical Support</h3>
+                                <p class="text-lg text-secondary font-semibold">Digital Identity</p>
+                            </div>
+                            <div class="text-muted-foreground font-medium">Jun 2025 - Present</div>
+                        </div>
+                        <ul class="space-y-2 text-muted-foreground">
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check text-accent mt-1"></i>
+                                Leading advanced SEO strategies across large-scale client projects
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check text-accent mt-1"></i>
+                                Providing technical support for all technical departments in addition to SEO
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check text-accent mt-1"></i>
+                                Conducting advanced keyword analysis and competitor research
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Recent Position -->
+                    <div class="experience-item card-gradient rounded-3xl border border-border p-8 transform hover:scale-[1.02] transition-transform duration-300">
+                        <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-6">
+                            <div>
+                                <h3 class="text-2xl font-bold text-primary mb-2">SEO Team Leader & YouTube SEO Specialist</h3>
+                                <p class="text-lg text-secondary font-semibold">Salasl Agency</p>
+                            </div>
+                            <div class="text-muted-foreground font-medium">Aug 2024 - Feb 2025</div>
+                        </div>
+                        <ul class="space-y-2 text-muted-foreground">
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check text-accent mt-1"></i>
+                                Led a team of specialists and content creators to execute SEO strategies
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check text-accent mt-1"></i>
+                                Conducted technical audits and optimized e-commerce sites
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check text-accent mt-1"></i>
+                                Optimized YouTube channels to increase views and engagement
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div id="experience-more" class="hidden space-y-8">
+                    <!-- Freelance Work -->
+                    <div class="experience-item card-gradient rounded-3xl border border-border p-8">
+                        <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-6">
+                            <div>
+                                <h3 class="text-2xl font-bold text-primary mb-2">Freelance SEO Specialist</h3>
+                                <p class="text-lg text-secondary font-semibold">Independent</p>
+                            </div>
+                            <div class="text-muted-foreground font-medium">Apr 2024 - Present</div>
+                        </div>
+                        <ul class="space-y-2 text-muted-foreground">
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check text-accent mt-1"></i>
+                                Providing SEO services for clients in Saudi and Egyptian markets
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check text-accent mt-1"></i>
+                                Worked across diverse niches including e-commerce and service websites
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check text-accent mt-1"></i>
+                                Conducting comprehensive keyword research and performance reporting
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Additional Positions -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div class="experience-item card-gradient rounded-3xl border border-border p-6">
+                            <div class="mb-4">
+                                <h3 class="text-xl font-bold text-primary mb-2">SEO Specialist</h3>
+                                <p class="text-secondary font-semibold">SMG Stride Media Group</p>
+                                <p class="text-sm text-muted-foreground">Feb 2025 - Apr 2025</p>
+                            </div>
+                            <ul class="space-y-1 text-sm text-muted-foreground">
+                                <li>• Executed SEO campaigns across multiple platforms</li>
+                                <li>• Conducted in-depth keyword analysis</li>
+                                <li>• Monitored analytics to refine performance</li>
+                            </ul>
+                        </div>
+
+                        <div class="experience-item card-gradient rounded-3xl border border-border p-6">
+                            <div class="mb-4">
+                                <h3 class="text-xl font-bold text-primary mb-2">SEO Specialist</h3>
+                                <p class="text-secondary font-semibold">Ayed Academy</p>
+                                <p class="text-sm text-muted-foreground">Dec 2024 - Present</p>
+                            </div>
+                            <ul class="space-y-1 text-sm text-muted-foreground">
+                                <li>• Managing SEO for websites and YouTube channels</li>
+                                <li>• Improving rankings and metadata optimization</li>
+                                <li>• Driving audience engagement and organic growth</li>
+                            </ul>
+                        </div>
+
+                        <div class="experience-item card-gradient rounded-3xl border border-border p-6">
+                            <div class="mb-4">
+                                <h3 class="text-xl font-bold text-primary mb-2">Junior SEO Specialist</h3>
+                                <p class="text-secondary font-semibold">Salasl Agency</p>
+                                <p class="text-sm text-muted-foreground">Mar 2024 - Aug 2024</p>
+                            </div>
+                            <ul class="space-y-1 text-sm text-muted-foreground">
+                                <li>• Conducted keyword research and competitor analysis</li>
+                                <li>• Optimized website structure and metadata</li>
+                                <li>• Applied Python for SERP scraping</li>
+                            </ul>
+                        </div>
+
+                        <div class="experience-item card-gradient rounded-3xl border border-border p-6">
+                            <div class="mb-4">
+                                <h3 class="text-xl font-bold text-primary mb-2">SEO Intern</h3>
+                                <p class="text-secondary font-semibold">Salasl Agency</p>
+                                <p class="text-sm text-muted-foreground">Feb 2024</p>
+                            </div>
+                            <ul class="space-y-1 text-sm text-muted-foreground">
+                                <li>• Implemented SEO strategies to improve rankings</li>
+                                <li>• Learned speed enhancement techniques</li>
+                                <li>• Conducted keyword research and analysis</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center">
+                    <button onclick="toggleExperience()" id="experience-toggle" class="bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-4 rounded-full font-semibold transition-all duration-300 hover:scale-105">
+                        View Complete Experience <i class="fas fa-chevron-down ml-2"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Experience Section -->
+
+    <!-- @COMPONENT: Contact Section -->
+    <section id="contact" class="py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-black mb-6 text-gradient">Get In Touch</h2>
+                <div class="w-24 h-1 bg-primary mx-auto rounded-full"></div>
+                <p class="text-xl text-muted-foreground mt-6 max-w-3xl mx-auto">
+                    Ready to boost your website's organic traffic? Let's discuss how I can help you achieve your SEO goals.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div class="space-y-8">
+                    <div class="card-gradient rounded-3xl border border-border p-8">
+                        <h3 class="text-2xl font-bold text-primary mb-6">Contact Information</h3>
+                        <div class="space-y-6">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-envelope text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-muted-foreground">Email</p>
+                                    <a href="mailto:Youseffwaleeed@gmail.com" class="text-lg font-semibold text-foreground hover:text-primary transition-colors">
+                                        Youseffwaleeed@gmail.com
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-secondary/20 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-phone text-secondary"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-muted-foreground">Phone</p>
+                                    <a href="tel:+201151060006" class="text-lg font-semibold text-foreground hover:text-secondary transition-colors">
+                                        +20 115 1060 006
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-accent/20 rounded-full flex items-center justify-center">
+                                    <i class="fab fa-linkedin text-accent"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-muted-foreground">LinkedIn</p>
+                                    <a href="https://www.linkedin.com/in/yousef-waleed-974b31300" target="_blank" class="text-lg font-semibold text-foreground hover:text-accent transition-colors">
+                                        Connect with me
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-map-marker-alt text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-muted-foreground">Location</p>
+                                    <p class="text-lg font-semibold text-foreground">Mansoura, Dikernis, Egypt</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card-gradient rounded-3xl border border-border p-8">
+                        <h3 class="text-2xl font-bold text-accent mb-6">Services Offered</h3>
+                        <div class="grid grid-cols-1 gap-4">
+                            <div class="flex items-center gap-3">
+                                <i class="fas fa-check text-primary"></i>
+                                <span class="text-foreground">Technical SEO Audits</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i class="fas fa-check text-primary"></i>
+                                <span class="text-foreground">YouTube SEO Optimization</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i class="fas fa-check text-primary"></i>
+                                <span class="text-foreground">E-commerce SEO</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i class="fas fa-check text-primary"></i>
+                                <span class="text-foreground">Content Strategy & Optimization</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i class="fas fa-check text-primary"></i>
+                                <span class="text-foreground">Local SEO Services</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i class="fas fa-check text-primary"></i>
+                                <span class="text-foreground">SEO Analytics & Reporting</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-gradient rounded-3xl border border-border p-8">
+                    <h3 class="text-2xl font-bold text-primary mb-6">Send Me a Message</h3>
+                    <form class="space-y-6" data-implementation="Contact form should integrate with email service">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="name" class="block text-sm font-semibold text-foreground mb-2">Name</label>
+                                <input type="text" id="name" name="name" required
+                                       class="w-full px-4 py-3 bg-muted border border-border rounded-xl text-foreground placeholder-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary transition-all"
+                                       placeholder="Your Name" data-mock="true">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-semibold text-foreground mb-2">Email</label>
+                                <input type="email" id="email" name="email" required
+                                       class="w-full px-4 py-3 bg-muted border border-border rounded-xl text-foreground placeholder-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary transition-all"
+                                       placeholder="your@email.com" data-mock="true">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="subject" class="block text-sm font-semibold text-foreground mb-2">Subject</label>
+                            <input type="text" id="subject" name="subject" required
+                                   class="w-full px-4 py-3 bg-muted border border-border rounded-xl text-foreground placeholder-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary transition-all"
+                                   placeholder="Project Discussion" data-mock="true">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-semibold text-foreground mb-2">Message</label>
+                            <textarea id="message" name="message" rows="6" required
+                                      class="w-full px-4 py-3 bg-muted border border-border rounded-xl text-foreground placeholder-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary transition-all resize-none"
+                                      placeholder="Tell me about your project and SEO goals..." data-mock="true"></textarea>
+                        </div>
+                        <button type="submit" 
+                                class="w-full bg-primary hover:bg-primary/90 text-primary-foreground py-4 rounded-xl font-semibold transition-all duration-300 hover:scale-[1.02] flex items-center justify-center gap-3"
+                                data-event="click:handleSubmit">
+                            <i class="fas fa-paper-plane"></i>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Contact Section -->
+
+    <!-- @COMPONENT: Footer -->
+    <footer class="bg-card border-t border-border py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <div class="text-2xl font-bold text-gradient mb-4">Youssef Waleed</div>
+                <p class="text-muted-foreground mb-6">SEO Specialist | YouTube SEO | SEO Analyst</p>
+                <div class="flex justify-center space-x-6 mb-8">
+                    <a href="https://www.linkedin.com/in/yousef-waleed-974b31300" target="_blank" 
+                       class="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center hover:bg-primary/30 transition-colors">
+                        <i class="fab fa-linkedin text-primary"></i>
+                    </a>
+                    <a href="mailto:Youseffwaleeed@gmail.com" 
+                       class="w-12 h-12 bg-secondary/20 rounded-full flex items-center justify-center hover:bg-secondary/30 transition-colors">
+                        <i class="fas fa-envelope text-secondary"></i>
+                    </a>
+                    <a href="tel:+201151060006" 
+                       class="w-12 h-12 bg-accent/20 rounded-full flex items-center justify-center hover:bg-accent/30 transition-colors">
+                        <i class="fas fa-phone text-accent"></i>
+                    </a>
+                </div>
+                <div class="border-t border-border pt-8">
+                    <p class="text-sm text-muted-foreground">
+                        © 2024 Youssef Waleed. All rights reserved. | Designed with creativity and powered by SEO expertise.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- @END_COMPONENT: Footer -->
+
+    <script>
+        (function() {
+            // About section toggle
+            function toggleAbout() {
+                const moreContent = document.getElementById('about-more');
+                const toggleBtn = document.getElementById('about-toggle');
+                const icon = toggleBtn.querySelector('i');
+                
+                if (moreContent.classList.contains('hidden')) {
+                    moreContent.classList.remove('hidden');
+                    toggleBtn.innerHTML = 'Read Less <i class="fas fa-chevron-up ml-2"></i>';
+                } else {
+                    moreContent.classList.add('hidden');
+                    toggleBtn.innerHTML = 'Read More <i class="fas fa-chevron-down ml-2"></i>';
+                }
+            }
+
+            // Experience section toggle
+            function toggleExperience() {
+                const moreContent = document.getElementById('experience-more');
+                const toggleBtn = document.getElementById('experience-toggle');
+                
+                if (moreContent.classList.contains('hidden')) {
+                    moreContent.classList.remove('hidden');
+                    toggleBtn.innerHTML = 'Show Less Experience <i class="fas fa-chevron-up ml-2"></i>';
+                } else {
+                    moreContent.classList.add('hidden');
+                    toggleBtn.innerHTML = 'View Complete Experience <i class="fas fa-chevron-down ml-2"></i>';
+                }
+            }
+
+            // Make functions global
+            window.toggleAbout = toggleAbout;
+            window.toggleExperience = toggleExperience;
+
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        const offsetTop = target.offsetTop - 80;
+                        window.scrollTo({
+                            top: offsetTop,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+
+            // Add animation classes on scroll
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.animationDelay = '0.2s';
+                        entry.target.classList.add('animate-slideIn');
+                    }
+                });
+            }, observerOptions);
+
+            // Observe sections for animation
+            document.querySelectorAll('.project-card, .skill-card, .experience-item').forEach(el => {
+                observer.observe(el);
+            });
+
+            // Form submission handler
+            const contactForm = document.querySelector('form');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    // TODO: Implement form submission logic
+                    alert('Form submission functionality to be implemented');
+                });
+            }
+        })();
+    </script>
+
+</body>
+</html>
